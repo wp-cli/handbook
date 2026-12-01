@@ -2,7 +2,7 @@
 
 WP-CLI is released every 3-4 months, typically around the beta period of [WordPress's release cycle](https://wordpress.org/about/roadmap/):
 
-* Current: [v3.0.0](https://github.com/wp-cli/wp-cli/releases/tag/v3.0.0) (December 1st, 2026)
+* Current: [v3.0.1](https://github.com/wp-cli/wp-cli/releases/tag/v3.0.1) (December 1st, 2026)
 
 Patch versions are released on an as-needed basis, usually to address bugs or regressions. The current version of WP-CLI is the only officially supported version.
 
