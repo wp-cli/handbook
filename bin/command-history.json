@@ -1,6 +1,353 @@
 {
     "baseline": "2.4.0",
     "commands": {
+        "ability": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "ability can-run": {
+            "since": "3.0.0",
+            "generic": true,
+            "options": {
+                "--input": "3.0.0"
+            }
+        },
+        "ability category": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "ability category exists": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "ability category get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "ability category list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "ability exists": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "ability get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "ability list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--category": "3.0.0",
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--namespace": "3.0.0",
+                "--public": "3.0.0",
+                "--show-in-rest": "3.0.0"
+            }
+        },
+        "ability run": {
+            "since": "3.0.0",
+            "generic": true,
+            "options": {
+                "--format": "3.0.0",
+                "--input": "3.0.0"
+            }
+        },
+        "ability validate": {
+            "since": "3.0.0",
+            "generic": true,
+            "options": {
+                "--input": "3.0.0"
+            }
+        },
+        "ai": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "ai check": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--type": "3.0.0"
+            }
+        },
+        "ai generate": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--destination-file": "3.0.0",
+                "--format": "3.0.0",
+                "--image": "3.0.0",
+                "--max-tokens": "3.0.0",
+                "--model": "3.0.0",
+                "--provider": "3.0.0",
+                "--stdout": "3.0.0",
+                "--system-instruction": "3.0.0",
+                "--temperature": "3.0.0",
+                "--top-k": "3.0.0",
+                "--top-p": "3.0.0"
+            }
+        },
+        "ai is-supported": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "ai status": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--format": "3.0.0"
+            }
+        },
+        "block": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "block binding": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "block binding get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "block binding list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "block pattern": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "block pattern get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "block pattern list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--category": "3.0.0",
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--inserter": "3.0.0",
+                "--search": "3.0.0"
+            }
+        },
+        "block pattern-category": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "block pattern-category get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "block pattern-category list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "block style": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "block style get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "block style list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--block": "3.0.0",
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "block synced-pattern": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "block synced-pattern create": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--content": "3.0.0",
+                "--porcelain": "3.0.0",
+                "--slug": "3.0.0",
+                "--status": "3.0.0",
+                "--sync-status": "3.0.0",
+                "--title": "3.0.0"
+            }
+        },
+        "block synced-pattern delete": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--force": "3.0.0"
+            }
+        },
+        "block synced-pattern get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "block synced-pattern list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--search": "3.0.0",
+                "--sync-status": "3.0.0"
+            }
+        },
+        "block synced-pattern update": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--content": "3.0.0",
+                "--sync-status": "3.0.0",
+                "--title": "3.0.0"
+            }
+        },
+        "block template": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "block template export": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--dir": "3.0.0",
+                "--file": "3.0.0",
+                "--stdout": "3.0.0",
+                "--type": "3.0.0"
+            }
+        },
+        "block template get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--type": "3.0.0"
+            }
+        },
+        "block template list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--area": "3.0.0",
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--post-type": "3.0.0",
+                "--slug": "3.0.0",
+                "--source": "3.0.0",
+                "--type": "3.0.0"
+            }
+        },
+        "block type": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "block type exists": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "block type get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "block type list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--dynamic": "3.0.0",
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--namespace": "3.0.0",
+                "--static": "3.0.0"
+            }
+        },
         "cache": {
             "since": "2.4.0",
             "generic": false,
@@ -45,6 +392,7 @@
             "since": "2.12.0",
             "generic": false,
             "options": {
+                "--expiration": "3.0.0",
                 "--format": "2.12.0",
                 "--group": "2.12.0"
             }
@@ -135,7 +483,10 @@
         "cli alias get": {
             "since": "2.4.0",
             "generic": false,
-            "options": {}
+            "options": {
+                "--field": "3.0.0",
+                "--raw": "3.0.0"
+            }
         },
         "cli alias is-group": {
             "since": "2.8.0",
@@ -146,7 +497,8 @@
             "since": "2.4.0",
             "generic": false,
             "options": {
-                "--format": "2.4.0"
+                "--format": "2.4.0",
+                "--raw": "3.0.0"
             }
         },
         "cli alias update": {
@@ -259,7 +611,22 @@
             "since": "2.4.0",
             "generic": true,
             "options": {
-                "--porcelain": "2.4.0"
+                "--comment_agent": "3.0.0",
+                "--comment_approved": "3.0.0",
+                "--comment_author": "3.0.0",
+                "--comment_author_IP": "3.0.0",
+                "--comment_author_email": "3.0.0",
+                "--comment_author_url": "3.0.0",
+                "--comment_content": "3.0.0",
+                "--comment_date": "3.0.0",
+                "--comment_date_gmt": "3.0.0",
+                "--comment_karma": "3.0.0",
+                "--comment_meta": "3.0.0",
+                "--comment_parent": "3.0.0",
+                "--comment_post_ID": "3.0.0",
+                "--comment_type": "3.0.0",
+                "--porcelain": "2.4.0",
+                "--user_id": "3.0.0"
             }
         },
         "comment delete": {
@@ -399,18 +766,47 @@
         "comment update": {
             "since": "2.4.0",
             "generic": true,
-            "options": {}
+            "options": {
+                "--comment_agent": "3.0.0",
+                "--comment_approved": "3.0.0",
+                "--comment_author": "3.0.0",
+                "--comment_author_IP": "3.0.0",
+                "--comment_author_email": "3.0.0",
+                "--comment_author_url": "3.0.0",
+                "--comment_content": "3.0.0",
+                "--comment_date": "3.0.0",
+                "--comment_date_gmt": "3.0.0",
+                "--comment_karma": "3.0.0",
+                "--comment_meta": "3.0.0",
+                "--comment_parent": "3.0.0",
+                "--comment_post_ID": "3.0.0",
+                "--comment_type": "3.0.0",
+                "--user_id": "3.0.0"
+            }
         },
         "config": {
             "since": "2.4.0",
             "generic": false,
             "options": {}
         },
+        "config add": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--anchor": "3.0.0",
+                "--config-file": "3.0.0",
+                "--placement": "3.0.0",
+                "--raw": "3.0.0",
+                "--separator": "3.0.0",
+                "--type": "3.0.0"
+            }
+        },
         "config create": {
             "since": "2.4.0",
             "generic": false,
             "options": {
                 "--config-file": "2.6.0",
+                "--db_password": "3.0.0",
                 "--dbcharset": "2.4.0",
                 "--dbcollate": "2.4.0",
                 "--dbhost": "2.4.0",
@@ -423,7 +819,8 @@
                 "--insecure": "2.5.0",
                 "--locale": "2.4.0",
                 "--skip-check": "2.4.0",
-                "--skip-salts": "2.4.0"
+                "--skip-salts": "2.4.0",
+                "--ssl": "3.0.0"
             }
         },
         "config delete": {
@@ -503,6 +900,40 @@
                 "--insecure": "2.5.0"
             }
         },
+        "config update": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--anchor": "3.0.0",
+                "--config-file": "3.0.0",
+                "--placement": "3.0.0",
+                "--raw": "3.0.0",
+                "--separator": "3.0.0",
+                "--type": "3.0.0"
+            }
+        },
+        "connectors": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "connectors get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "connectors list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--status": "3.0.0"
+            }
+        },
         "core": {
             "since": "2.4.0",
             "generic": false,
@@ -520,6 +951,13 @@
                 "--minor": "2.4.0"
             }
         },
+        "core check-update-db": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--network": "3.0.0"
+            }
+        },
         "core download": {
             "since": "2.4.0",
             "generic": false,
@@ -530,6 +968,7 @@
                 "--locale": "2.4.0",
                 "--path": "2.4.0",
                 "--skip-content": "2.4.0",
+                "--skip-locale-check": "3.0.0",
                 "--version": "2.4.0"
             }
         },
@@ -538,6 +977,7 @@
             "generic": false,
             "options": {
                 "--admin_email": "2.4.0",
+                "--admin_pass": "3.0.0",
                 "--admin_password": "2.4.0",
                 "--admin_user": "2.4.0",
                 "--locale": "2.7.0",
@@ -571,6 +1011,7 @@
                 "--admin_password": "2.4.0",
                 "--admin_user": "2.4.0",
                 "--base": "2.4.0",
+                "--locale": "3.0.0",
                 "--skip-config": "2.4.0",
                 "--skip-email": "2.4.0",
                 "--subdomains": "2.4.0",
@@ -583,6 +1024,7 @@
             "generic": false,
             "options": {
                 "--force": "2.4.0",
+                "--format": "3.0.0",
                 "--insecure": "2.5.0",
                 "--locale": "2.4.0",
                 "--minor": "2.4.0",
@@ -602,6 +1044,7 @@
             "generic": false,
             "options": {
                 "--exclude": "2.12.0",
+                "--format": "3.0.0",
                 "--include-root": "2.8.0",
                 "--insecure": "2.5.0",
                 "--locale": "2.4.0",
@@ -631,7 +1074,8 @@
             "options": {
                 "--all": "2.11.0",
                 "--due-now": "2.11.0",
-                "--exclude": "2.11.0"
+                "--exclude": "2.11.0",
+                "--match-args": "3.0.0"
             }
         },
         "cron event list": {
@@ -649,7 +1093,8 @@
             "options": {
                 "--all": "2.4.0",
                 "--due-now": "2.4.0",
-                "--exclude": "2.8.0"
+                "--exclude": "2.8.0",
+                "--network": "3.0.0"
             }
         },
         "cron event schedule": {
@@ -751,6 +1196,7 @@
                 "--dbuser": "2.4.0",
                 "--defaults": "2.5.0",
                 "--exclude_tables": "2.4.0",
+                "--exclude_tables_data": "3.0.0",
                 "--include-tablespaces": "2.5.0",
                 "--porcelain": "2.4.0",
                 "--tables": "2.4.0"
@@ -763,7 +1209,8 @@
                 "--dbpass": "2.4.0",
                 "--dbuser": "2.4.0",
                 "--defaults": "2.5.0",
-                "--skip-optimization": "2.4.0"
+                "--skip-optimization": "2.4.0",
+                "--skip-sql-mode-compat": "3.0.0"
             }
         },
         "db optimize": {
@@ -786,7 +1233,8 @@
             "options": {
                 "--dbpass": "2.4.0",
                 "--dbuser": "2.4.0",
-                "--defaults": "2.5.0"
+                "--defaults": "2.5.0",
+                "--skip-sql-mode-compat": "3.0.0"
             }
         },
         "db repair": {
@@ -838,6 +1286,7 @@
                 "--all-tables": "2.4.0",
                 "--all-tables-with-prefix": "2.4.0",
                 "--decimals": "2.6.0",
+                "--fields": "3.0.0",
                 "--format": "2.4.0",
                 "--human-readable": "2.4.0",
                 "--network": "2.4.0",
@@ -846,6 +1295,17 @@
                 "--scope": "2.4.0",
                 "--size_format": "2.4.0",
                 "--tables": "2.4.0"
+            }
+        },
+        "db status": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--dbpass": "3.0.0",
+                "--dbuser": "3.0.0",
+                "--defaults": "3.0.0",
+                "--format": "3.0.0",
+                "--skip-check": "3.0.0"
             }
         },
         "db tables": {
@@ -857,6 +1317,22 @@
                 "--format": "2.4.0",
                 "--network": "2.4.0",
                 "--scope": "2.4.0"
+            }
+        },
+        "db users": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "db users create": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--dbpass": "3.0.0",
+                "--dbuser": "3.0.0",
+                "--defaults": "3.0.0",
+                "--grant-privileges": "3.0.0",
+                "--password": "3.0.0"
             }
         },
         "embed": {
@@ -946,6 +1422,7 @@
             "since": "2.4.0",
             "generic": false,
             "options": {
+                "--hook": "3.0.0",
                 "--skip-wordpress": "2.4.0"
             }
         },
@@ -953,6 +1430,7 @@
             "since": "2.4.0",
             "generic": false,
             "options": {
+                "--hook": "3.0.0",
                 "--skip-wordpress": "2.4.0",
                 "--use-include": "2.8.0"
             }
@@ -974,22 +1452,124 @@
                 "--post_status": "2.4.0",
                 "--post_type": "2.4.0",
                 "--post_type__not_in": "2.4.0",
+                "--skip_authors": "3.0.0",
                 "--skip_comments": "2.4.0",
+                "--skip_terms": "3.0.0",
                 "--start_date": "2.4.0",
                 "--start_id": "2.4.0",
                 "--stdout": "2.4.0",
                 "--with_attachments": "2.4.0"
             }
         },
+        "font": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "font collection": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "font collection get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "font collection is-registered": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "font collection list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "font collection list-categories": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "font collection list-families": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--category": "3.0.0",
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "font face": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "font face install": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--font-display": "3.0.0",
+                "--font-family": "3.0.0",
+                "--font-style": "3.0.0",
+                "--font-weight": "3.0.0",
+                "--porcelain": "3.0.0",
+                "--src": "3.0.0"
+            }
+        },
+        "font family": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "font family install": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--porcelain": "3.0.0"
+            }
+        },
         "help": {
             "since": "2.4.0",
             "generic": false,
-            "options": {}
+            "options": {
+                "--full": "3.0.0"
+            }
         },
         "i18n": {
             "since": "2.4.0",
             "generic": false,
             "options": {}
+        },
+        "i18n audit": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--domain": "3.0.0",
+                "--exclude": "3.0.0",
+                "--format": "3.0.0",
+                "--ignore-domain": "3.0.0",
+                "--include": "3.0.0",
+                "--skip-blade": "3.0.0",
+                "--skip-block-json": "3.0.0",
+                "--skip-js": "3.0.0",
+                "--skip-php": "3.0.0",
+                "--skip-theme-json": "3.0.0",
+                "--slug": "3.0.0"
+            }
         },
         "i18n make-json": {
             "since": "2.4.0",
@@ -1011,7 +1591,9 @@
         "i18n make-php": {
             "since": "2.10.0",
             "generic": false,
-            "options": {}
+            "options": {
+                "--pretty-print": "3.0.0"
+            }
         },
         "i18n make-pot": {
             "since": "2.4.0",
@@ -1040,14 +1622,86 @@
         "i18n update-po": {
             "since": "2.7.0",
             "generic": false,
+            "options": {
+                "--purge": "3.0.0"
+            }
+        },
+        "icon": {
+            "since": "3.0.0",
+            "generic": false,
             "options": {}
+        },
+        "icon collection": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "icon collection get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "icon collection is-registered": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "icon collection list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "icon get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "icon is-registered": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "icon list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--collection": "3.0.0",
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--search": "3.0.0"
+            }
+        },
+        "icon render": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--class": "3.0.0",
+                "--label": "3.0.0",
+                "--size": "3.0.0"
+            }
         },
         "import": {
             "since": "2.4.0",
             "generic": false,
             "options": {
                 "--authors": "2.4.0",
-                "--skip": "2.4.0"
+                "--importer": "3.0.0",
+                "--rewrite_urls": "3.0.0",
+                "--skip": "2.4.0",
+                "--source-dir": "3.0.0"
             }
         },
         "language": {
@@ -1069,7 +1723,8 @@
             "since": "2.4.0",
             "generic": false,
             "options": {
-                "--activate": "2.4.0"
+                "--activate": "2.4.0",
+                "--format": "3.0.0"
             }
         },
         "language core is-installed": {
@@ -1095,7 +1750,8 @@
             "since": "2.4.0",
             "generic": false,
             "options": {
-                "--dry-run": "2.4.0"
+                "--dry-run": "2.4.0",
+                "--format": "3.0.0"
             }
         },
         "language plugin": {
@@ -1139,7 +1795,8 @@
             "generic": false,
             "options": {
                 "--all": "2.4.0",
-                "--dry-run": "2.4.0"
+                "--dry-run": "2.4.0",
+                "--format": "3.0.0"
             }
         },
         "language theme": {
@@ -1183,7 +1840,8 @@
             "generic": false,
             "options": {
                 "--all": "2.4.0",
-                "--dry-run": "2.4.0"
+                "--dry-run": "2.4.0",
+                "--format": "3.0.0"
             }
         },
         "maintenance-mode": {
@@ -1240,6 +1898,7 @@
                 "--alt": "2.4.0",
                 "--caption": "2.4.0",
                 "--desc": "2.4.0",
+                "--destination-dir": "3.0.0",
                 "--featured_image": "2.4.0",
                 "--file_name": "2.10.0",
                 "--porcelain": "2.4.0",
@@ -1247,7 +1906,17 @@
                 "--post_name": "2.8.0",
                 "--preserve-filetime": "2.4.0",
                 "--skip-copy": "2.4.0",
+                "--skip-duplicates": "3.0.0",
                 "--title": "2.4.0"
+            }
+        },
+        "media prune": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--image_size": "3.0.0",
+                "--remove-abandoned": "3.0.0",
+                "--yes": "3.0.0"
             }
         },
         "media regenerate": {
@@ -1258,7 +1927,16 @@
                 "--image_size": "2.4.0",
                 "--only-missing": "2.4.0",
                 "--skip-delete": "2.4.0",
+                "--update-attachment-refs": "3.0.0",
                 "--yes": "2.4.0"
+            }
+        },
+        "media replace": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--porcelain": "3.0.0",
+                "--skip-delete": "3.0.0"
             }
         },
         "menu": {
@@ -1311,6 +1989,21 @@
                 "--title": "2.4.0"
             }
         },
+        "menu item add-post-type-archive": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--attr-title": "3.0.0",
+                "--classes": "3.0.0",
+                "--description": "3.0.0",
+                "--link": "3.0.0",
+                "--parent-id": "3.0.0",
+                "--porcelain": "3.0.0",
+                "--position": "3.0.0",
+                "--target": "3.0.0",
+                "--title": "3.0.0"
+            }
+        },
         "menu item add-term": {
             "since": "2.4.0",
             "generic": false,
@@ -1330,6 +2023,15 @@
             "since": "2.4.0",
             "generic": false,
             "options": {}
+        },
+        "menu item get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
         },
         "menu item list": {
             "since": "2.4.0",
@@ -1534,19 +2236,35 @@
                 "--format": "2.4.0"
             }
         },
+        "package get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--skip-update-check": "3.0.0"
+            }
+        },
         "package install": {
             "since": "2.4.0",
             "generic": false,
             "options": {
-                "--insecure": "2.5.0"
+                "--insecure": "2.5.0",
+                "--interaction": "3.0.0"
             }
+        },
+        "package is-installed": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
         },
         "package list": {
             "since": "2.4.0",
             "generic": false,
             "options": {
                 "--fields": "2.4.0",
-                "--format": "2.4.0"
+                "--format": "2.4.0",
+                "--skip-update-check": "3.0.0"
             }
         },
         "package path": {
@@ -1558,13 +2276,17 @@
             "since": "2.4.0",
             "generic": false,
             "options": {
-                "--insecure": "2.6.0"
+                "--insecure": "2.6.0",
+                "--interaction": "3.0.0"
             }
         },
         "package update": {
             "since": "2.4.0",
             "generic": false,
-            "options": {}
+            "options": {
+                "--insecure": "3.0.0",
+                "--interaction": "3.0.0"
+            }
         },
         "plugin": {
             "since": "2.4.0",
@@ -1577,6 +2299,7 @@
             "options": {
                 "--all": "2.4.0",
                 "--exclude": "2.7.0",
+                "--force": "3.0.0",
                 "--network": "2.4.0"
             }
         },
@@ -1612,6 +2335,16 @@
                 "--format": "2.8.0"
             }
         },
+        "plugin check-update": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--all": "3.0.0",
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
         "plugin deactivate": {
             "since": "2.4.0",
             "generic": false,
@@ -1628,6 +2361,16 @@
             "options": {
                 "--all": "2.4.0",
                 "--exclude": "2.7.0"
+            }
+        },
+        "plugin download": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--force": "3.0.0",
+                "--insecure": "3.0.0",
+                "--target-path": "3.0.0",
+                "--version": "3.0.0"
             }
         },
         "plugin get": {
@@ -1648,7 +2391,18 @@
                 "--force": "2.4.0",
                 "--ignore-requirements": "2.12.0",
                 "--insecure": "2.5.0",
-                "--version": "2.4.0"
+                "--slug": "3.0.0",
+                "--version": "2.4.0",
+                "--with-dependencies": "3.0.0"
+            }
+        },
+        "plugin install-dependencies": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--activate": "3.0.0",
+                "--activate-network": "3.0.0",
+                "--force": "3.0.0"
             }
         },
         "plugin is-active": {
@@ -1720,9 +2474,11 @@
             "generic": false,
             "options": {
                 "--all": "2.4.0",
+                "--auto-update-indicated": "3.0.0",
                 "--dry-run": "2.4.0",
                 "--exclude": "2.4.0",
                 "--format": "2.4.0",
+                "--include-vcs": "3.0.0",
                 "--insecure": "2.5.0",
                 "--minor": "2.4.0",
                 "--patch": "2.4.0",
@@ -1735,6 +2491,7 @@
             "options": {
                 "--all": "2.4.0",
                 "--exclude": "2.9.0",
+                "--exclude-mu-plugins": "3.0.0",
                 "--format": "2.4.0",
                 "--insecure": "2.5.0",
                 "--strict": "2.4.0",
@@ -1746,6 +2503,136 @@
             "generic": false,
             "options": {}
         },
+        "post block": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "post block clone": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--porcelain": "3.0.0",
+                "--position": "3.0.0"
+            }
+        },
+        "post block count": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--block": "3.0.0",
+                "--format": "3.0.0",
+                "--post-status": "3.0.0",
+                "--post-type": "3.0.0"
+            }
+        },
+        "post block export": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--file": "3.0.0",
+                "--format": "3.0.0",
+                "--raw": "3.0.0"
+            }
+        },
+        "post block extract": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--attr": "3.0.0",
+                "--block": "3.0.0",
+                "--content": "3.0.0",
+                "--format": "3.0.0",
+                "--index": "3.0.0"
+            }
+        },
+        "post block get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--format": "3.0.0",
+                "--raw": "3.0.0"
+            }
+        },
+        "post block import": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--file": "3.0.0",
+                "--porcelain": "3.0.0",
+                "--position": "3.0.0",
+                "--replace": "3.0.0"
+            }
+        },
+        "post block insert": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--attrs": "3.0.0",
+                "--content": "3.0.0",
+                "--porcelain": "3.0.0",
+                "--position": "3.0.0"
+            }
+        },
+        "post block list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--format": "3.0.0",
+                "--nested": "3.0.0"
+            }
+        },
+        "post block move": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--porcelain": "3.0.0"
+            }
+        },
+        "post block parse": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--format": "3.0.0",
+                "--raw": "3.0.0"
+            }
+        },
+        "post block remove": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--all": "3.0.0",
+                "--index": "3.0.0",
+                "--porcelain": "3.0.0"
+            }
+        },
+        "post block render": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--block": "3.0.0"
+            }
+        },
+        "post block replace": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--all": "3.0.0",
+                "--attrs": "3.0.0",
+                "--content": "3.0.0",
+                "--porcelain": "3.0.0"
+            }
+        },
+        "post block update": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--attrs": "3.0.0",
+                "--content": "3.0.0",
+                "--porcelain": "3.0.0",
+                "--replace-attrs": "3.0.0"
+            }
+        },
         "post create": {
             "since": "2.4.0",
             "generic": true,
@@ -1754,8 +2641,10 @@
                 "--edit": "2.4.0",
                 "--from-post": "2.4.0",
                 "--guid": "2.4.0",
+                "--import_id": "3.0.0",
                 "--menu_order": "2.4.0",
                 "--meta_input": "2.4.0",
+                "--page_template": "3.0.0",
                 "--ping_status": "2.4.0",
                 "--pinged": "2.4.0",
                 "--porcelain": "2.4.0",
@@ -1823,13 +2712,87 @@
                 "--format": "2.4.0"
             }
         },
+        "post has-block": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "post has-blocks": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
         "post list": {
             "since": "2.4.0",
             "generic": true,
             "options": {
+                "--ID": "3.0.0",
+                "--attachment_id": "3.0.0",
+                "--author": "3.0.0",
+                "--author__in": "3.0.0",
+                "--author__not_in": "3.0.0",
+                "--author_name": "3.0.0",
+                "--cat": "3.0.0",
+                "--category__and": "3.0.0",
+                "--category__in": "3.0.0",
+                "--category__not_in": "3.0.0",
+                "--category_name": "3.0.0",
+                "--comment_count": "3.0.0",
+                "--comment_status": "3.0.0",
+                "--date_query": "3.0.0",
+                "--day": "3.0.0",
+                "--exact": "3.0.0",
                 "--field": "2.4.0",
                 "--fields": "2.4.0",
-                "--format": "2.4.0"
+                "--format": "2.4.0",
+                "--hour": "3.0.0",
+                "--m": "3.0.0",
+                "--menu_order": "3.0.0",
+                "--meta_compare": "3.0.0",
+                "--meta_key": "3.0.0",
+                "--meta_query": "3.0.0",
+                "--meta_value": "3.0.0",
+                "--minute": "3.0.0",
+                "--monthnum": "3.0.0",
+                "--name": "3.0.0",
+                "--nopaging": "3.0.0",
+                "--offset": "3.0.0",
+                "--order": "3.0.0",
+                "--orderby": "3.0.0",
+                "--p": "3.0.0",
+                "--page_id": "3.0.0",
+                "--paged": "3.0.0",
+                "--pagename": "3.0.0",
+                "--perm": "3.0.0",
+                "--ping_status": "3.0.0",
+                "--post__in": "3.0.0",
+                "--post__not_in": "3.0.0",
+                "--post_author": "3.0.0",
+                "--post_mime_type": "3.0.0",
+                "--post_name": "3.0.0",
+                "--post_name__in": "3.0.0",
+                "--post_parent": "3.0.0",
+                "--post_parent__in": "3.0.0",
+                "--post_parent__not_in": "3.0.0",
+                "--post_status": "3.0.0",
+                "--post_title": "3.0.0",
+                "--post_type": "3.0.0",
+                "--posts_per_page": "3.0.0",
+                "--s": "3.0.0",
+                "--search_columns": "3.0.0",
+                "--second": "3.0.0",
+                "--sentence": "3.0.0",
+                "--tag": "3.0.0",
+                "--tag__and": "3.0.0",
+                "--tag__in": "3.0.0",
+                "--tag__not_in": "3.0.0",
+                "--tag_id": "3.0.0",
+                "--tag_slug__and": "3.0.0",
+                "--tag_slug__in": "3.0.0",
+                "--tax_query": "3.0.0",
+                "--title": "3.0.0",
+                "--w": "3.0.0",
+                "--year": "3.0.0"
             }
         },
         "post meta": {
@@ -1897,6 +2860,32 @@
                 "--format": "2.4.0"
             }
         },
+        "post revision": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "post revision diff": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0"
+            }
+        },
+        "post revision prune": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--earliest": "3.0.0",
+                "--latest": "3.0.0",
+                "--yes": "3.0.0"
+            }
+        },
+        "post revision restore": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
         "post term": {
             "since": "2.4.0",
             "generic": false,
@@ -1942,6 +2931,7 @@
                 "--guid": "2.4.0",
                 "--menu_order": "2.4.0",
                 "--meta_input": "2.4.0",
+                "--page_template": "3.0.0",
                 "--ping_status": "2.4.0",
                 "--pinged": "2.4.0",
                 "--post_author": "2.4.0",
@@ -2183,6 +3173,8 @@
                 "--include-columns": "2.4.0",
                 "--log": "2.4.0",
                 "--network": "2.4.0",
+                "--new": "3.0.0",
+                "--old": "3.0.0",
                 "--precise": "2.4.0",
                 "--recurse-objects": "2.4.0",
                 "--regex": "2.4.0",
@@ -2200,6 +3192,7 @@
             "since": "2.4.0",
             "generic": false,
             "options": {
+                "--adapt-scheme": "3.0.0",
                 "--config": "2.4.0",
                 "--docroot": "2.4.0",
                 "--host": "2.4.0",
@@ -2210,7 +3203,9 @@
             "since": "2.4.0",
             "generic": false,
             "options": {
-                "--basic": "2.4.0"
+                "--basic": "2.4.0",
+                "--hook": "3.0.0",
+                "--watch": "3.0.0"
             }
         },
         "sidebar": {
@@ -2218,12 +3213,26 @@
             "generic": false,
             "options": {}
         },
+        "sidebar exists": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "sidebar get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
         "sidebar list": {
             "since": "2.4.0",
             "generic": false,
             "options": {
                 "--fields": "2.4.0",
-                "--format": "2.4.0"
+                "--format": "2.4.0",
+                "--inactive": "3.0.0"
             }
         },
         "site": {
@@ -2253,6 +3262,7 @@
                 "--network_id": "2.4.0",
                 "--porcelain": "2.4.0",
                 "--private": "2.4.0",
+                "--site-url": "3.0.0",
                 "--slug": "2.4.0",
                 "--title": "2.4.0"
             }
@@ -2268,6 +3278,7 @@
             "since": "2.4.0",
             "generic": false,
             "options": {
+                "--delete-tables-with-prefix": "3.0.0",
                 "--keep-tables": "2.4.0",
                 "--slug": "2.4.0",
                 "--yes": "2.4.0"
@@ -2293,16 +3304,63 @@
                 "--slug": "2.11.0"
             }
         },
+        "site get": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
         "site list": {
             "since": "2.4.0",
             "generic": true,
             "options": {
+                "--ID": "3.0.0",
+                "--archived": "3.0.0",
+                "--blog_id": "3.0.0",
+                "--date_query": "3.0.0",
+                "--deleted": "3.0.0",
+                "--domain": "3.0.0",
+                "--domain__in": "3.0.0",
+                "--domain__not_in": "3.0.0",
                 "--field": "2.4.0",
                 "--fields": "2.4.0",
                 "--format": "2.4.0",
+                "--lang__in": "3.0.0",
+                "--lang__not_in": "3.0.0",
+                "--lang_id": "3.0.0",
+                "--last_updated": "3.0.0",
+                "--mature": "3.0.0",
+                "--meta_compare": "3.0.0",
+                "--meta_key": "3.0.0",
+                "--meta_query": "3.0.0",
+                "--meta_type": "3.0.0",
+                "--meta_value": "3.0.0",
                 "--network": "2.4.0",
+                "--network__in": "3.0.0",
+                "--network__not_in": "3.0.0",
+                "--network_id": "3.0.0",
+                "--no_found_rows": "3.0.0",
+                "--number": "3.0.0",
+                "--offset": "3.0.0",
+                "--order": "3.0.0",
+                "--orderby": "3.0.0",
+                "--path__in": "3.0.0",
+                "--path__not_in": "3.0.0",
+                "--public": "3.0.0",
+                "--registered": "3.0.0",
+                "--search": "3.0.0",
+                "--search_columns": "3.0.0",
+                "--site-path": "3.0.0",
                 "--site__in": "2.4.0",
-                "--site_user": "2.10.0"
+                "--site__not_in": "3.0.0",
+                "--site_id": "3.0.0",
+                "--site_user": "2.10.0",
+                "--spam": "3.0.0",
+                "--update_site_cache": "3.0.0",
+                "--update_site_meta_cache": "3.0.0"
             }
         },
         "site mature": {
@@ -2475,6 +3533,42 @@
                 "--slug": "2.9.0"
             }
         },
+        "site-health": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "site-health check": {
+            "since": "3.0.0",
+            "generic": true,
+            "options": {
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "site-health info": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--all": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--private": "3.0.0"
+            }
+        },
+        "site-health list-info-sections": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
+        "site-health status": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
         "super-admin": {
             "since": "2.4.0",
             "generic": false,
@@ -2639,6 +3733,13 @@
                 "--to": "2.4.0"
             }
         },
+        "term prune": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--dry-run": "3.0.0"
+            }
+        },
         "term recount": {
             "since": "2.4.0",
             "generic": false,
@@ -2697,6 +3798,16 @@
                 "--format": "2.8.0"
             }
         },
+        "theme check-update": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--all": "3.0.0",
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0"
+            }
+        },
         "theme delete": {
             "since": "2.4.0",
             "generic": false,
@@ -2710,6 +3821,16 @@
             "generic": false,
             "options": {
                 "--network": "2.4.0"
+            }
+        },
+        "theme download": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--force": "3.0.0",
+                "--insecure": "3.0.0",
+                "--target-path": "3.0.0",
+                "--version": "3.0.0"
             }
         },
         "theme enable": {
@@ -2737,6 +3858,7 @@
                 "--force": "2.4.0",
                 "--ignore-requirements": "2.12.0",
                 "--insecure": "2.5.0",
+                "--slug": "3.0.0",
                 "--version": "2.4.0"
             }
         },
@@ -2823,9 +3945,11 @@
             "generic": false,
             "options": {
                 "--all": "2.4.0",
+                "--auto-update-indicated": "3.0.0",
                 "--dry-run": "2.4.0",
                 "--exclude": "2.4.0",
                 "--format": "2.4.0",
+                "--include-vcs": "3.0.0",
                 "--insecure": "2.5.0",
                 "--minor": "2.10.0",
                 "--patch": "2.10.0",
@@ -2949,11 +4073,21 @@
             "since": "2.6.0",
             "generic": true,
             "options": {
+                "--app-id": "3.0.0",
+                "--app_id": "3.0.0",
+                "--created": "3.0.0",
                 "--field": "2.6.0",
                 "--fields": "2.6.0",
                 "--format": "2.6.0",
+                "--last-ip": "3.0.0",
+                "--last-used": "3.0.0",
+                "--last_ip": "3.0.0",
+                "--last_used": "3.0.0",
+                "--name": "3.0.0",
                 "--order": "2.6.0",
-                "--orderby": "2.6.0"
+                "--orderby": "2.6.0",
+                "--password": "3.0.0",
+                "--uuid": "3.0.0"
             }
         },
         "user application-password record-usage": {
@@ -2964,7 +4098,9 @@
         "user application-password update": {
             "since": "2.6.0",
             "generic": true,
-            "options": {}
+            "options": {
+                "--name": "3.0.0"
+            }
         },
         "user check-password": {
             "since": "2.4.0",
@@ -2986,6 +4122,7 @@
                 "--rich_editing": "2.4.0",
                 "--role": "2.4.0",
                 "--send-email": "2.4.0",
+                "--syntax_highlighting": "3.0.0",
                 "--user_nicename": "2.4.0",
                 "--user_pass": "2.4.0",
                 "--user_registered": "2.4.0",
@@ -3107,6 +4244,51 @@
             "generic": false,
             "options": {
                 "--format": "2.4.0"
+            }
+        },
+        "user privacy-request": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "user privacy-request complete": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "user privacy-request create": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--porcelain": "3.0.0",
+                "--send-email": "3.0.0",
+                "--status": "3.0.0"
+            }
+        },
+        "user privacy-request delete": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "user privacy-request erase": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "user privacy-request export": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {}
+        },
+        "user privacy-request list": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--action-type": "3.0.0",
+                "--field": "3.0.0",
+                "--fields": "3.0.0",
+                "--format": "3.0.0",
+                "--status": "3.0.0"
             }
         },
         "user remove-cap": {
@@ -3241,14 +4423,23 @@
             "since": "2.4.0",
             "generic": true,
             "options": {
+                "--admin_color": "3.0.0",
+                "--comment_shortcuts": "3.0.0",
                 "--description": "2.4.0",
                 "--display_name": "2.4.0",
                 "--first_name": "2.4.0",
                 "--last_name": "2.4.0",
+                "--locale": "3.0.0",
+                "--meta_input": "3.0.0",
                 "--nickname": "2.4.0",
                 "--rich_editing": "2.4.0",
                 "--role": "2.4.0",
+                "--show_admin_bar_front": "3.0.0",
                 "--skip-email": "2.4.0",
+                "--spam": "3.0.0",
+                "--syntax_highlighting": "3.0.0",
+                "--use_ssl": "3.0.0",
+                "--user_activation_key": "3.0.0",
                 "--user_email": "2.4.0",
                 "--user_nicename": "2.4.0",
                 "--user_pass": "2.4.0",
@@ -3292,11 +4483,19 @@
                 "--sidebar-id": "2.4.0"
             }
         },
+        "widget patch": {
+            "since": "3.0.0",
+            "generic": false,
+            "options": {
+                "--format": "3.0.0"
+            }
+        },
         "widget reset": {
             "since": "2.4.0",
             "generic": false,
             "options": {
-                "--all": "2.4.0"
+                "--all": "2.4.0",
+                "--inactive": "3.0.0"
             }
         },
         "widget update": {

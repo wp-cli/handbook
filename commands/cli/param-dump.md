@@ -1,6 +1,6 @@
 # wp cli param-dump
 
-Dumps the list of global parameters, as JSON or in var_export format.
+Dumps the list of global parameters, as JSON or in plaintext format.
 
 This command runs on the `before_wp_load` hook, just before the WP load process begins.
 
@@ -12,7 +12,7 @@ See the [argument syntax](https://make.wordpress.org/cli/handbook/references/arg
 : Display current values also.
 
 [\--format=&lt;format&gt;]
-: Render output in a particular format.
+: Render output in a particular format. Note: `var_export` is an alias for `plaintext`.
 \---
 default: json
 options:
@@ -25,6 +25,7 @@ options:
 
     # Dump the list of global parameters.
     $ wp cli param-dump --format=var_export
+    $ wp cli param-dump --format=plaintext
     array (
       'path' =>
       array (

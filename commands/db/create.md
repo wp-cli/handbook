@@ -6,7 +6,7 @@ This command runs on the `after_wp_config_load` hook, after wp-config.php has be
 
 Options added later: `--defaults` (2.6.0).
 
-Runs `CREATE_DATABASE` SQL statement using `DB_HOST`, `DB_NAME`, `DB_USER` and `DB_PASSWORD` database credentials specified in wp-config.php.
+Runs `CREATE_DATABASE` SQL statement using `DB_HOST`, `DB_NAME`, `DB_USER` and `DB_PASSWORD` database credentials specified in wp-config.php. Requires MySQL/MariaDB client binaries to be available.
 
 ### OPTIONS
 

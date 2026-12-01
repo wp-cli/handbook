@@ -2,7 +2,7 @@
 
 Manages registered SVG icons.
 
-> **Note:** This command is not part of a stable WP-CLI release yet. To use it now, [switch to the nightly build](https://make.wordpress.org/cli/handbook/guides/installing/#updating-wp-cli) with `wp cli update --nightly`. If you installed the command as a separate package, updating that package may be enough.
+Available since WP-CLI 3.0.0.
 
 Icons are registered in code with `wp_register_icon()` by WordPress core, themes, and plugins, and always belong to an icon collection. Because they only exist for the duration of a request, they cannot be created or deleted from the command line.
 

@@ -1,10 +1,12 @@
 # wp db cli
 
-Opens a MySQL console using credentials from wp-config.php
+Opens a MySQL console using credentials from wp-config.php.
 
 This command runs on the `after_wp_config_load` hook, after wp-config.php has been loaded into scope.
 
 **Alias:** `connect`
+
+Requires `mysql` or `mariadb` client binary to be available.
 
 ### OPTIONS
 

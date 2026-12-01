@@ -4,16 +4,16 @@ Installs a WP-CLI package.
 
 This command runs on the `before_wp_load` hook, just before the WP load process begins.
 
-> **Note:** The following options are not part of a stable WP-CLI release yet: `--interaction`. To use them now, [switch to the nightly build](https://make.wordpress.org/cli/handbook/guides/installing/#updating-wp-cli) with `wp cli update --nightly`. If you installed the command as a separate package, updating that package may be enough.
-
-Options added later: `--insecure` (2.5.0).
+Options added later: `--insecure` (2.5.0), `--interaction` (3.0.0).
 
 Packages are required to be a valid Composer package, and can be specified as:
 
-* Package name from WP-CLI's package index.
+* Package name, such as `wp-cli/server-command`.
 * Git URL accessible by the current shell user.
 * Path to a directory on the local machine.
 * Local or remote .zip file.
+
+A package name is looked up in WP-CLI's package index, which is deprecated, and then on Packagist. If neither has it, WP-CLI tries `https://github.com/<package-name>.git` and then `https://gitlab.com/<package-name>.git`. Set the `GITHUB_TOKEN` or `GITLAB_TOKEN` environment variable to avoid rate limiting on that check.
 
 Packages are installed to `~/.wp-cli/packages/` by default. Use the `WP_CLI_PACKAGES_DIR` environment variable to provide a custom path.
 

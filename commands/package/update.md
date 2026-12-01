@@ -4,10 +4,13 @@ Updates installed WP-CLI packages to their latest version.
 
 This command runs on the `before_wp_load` hook, just before the WP load process begins.
 
-> **Note:** The following options are not part of a stable WP-CLI release yet: `--interaction`. To use them now, [switch to the nightly build](https://make.wordpress.org/cli/handbook/guides/installing/#updating-wp-cli) with `wp cli update --nightly`. If you installed the command as a separate package, updating that package may be enough.
+Options added later: `--insecure` (3.0.0), `--interaction` (3.0.0).
 
 [&lt;package-name&gt;...]
 : One or more package names to update. If not specified, all packages will be updated.
+
+[\--insecure]
+: Retry downloads without certificate validation if TLS handshake fails. Note: This makes the request vulnerable to a MITM attack.
 
 [\--interaction]
 : Control interactive mode. Use `--no-interaction` to disable prompts (interactive by default). Useful for scripting.

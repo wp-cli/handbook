@@ -2,7 +2,7 @@
 
 Lists all available AI connectors.
 
-> **Note:** This command is not part of a stable WP-CLI release yet. To use it now, [switch to the nightly build](https://make.wordpress.org/cli/handbook/guides/installing/#updating-wp-cli) with `wp cli update --nightly`. If you installed the command as a separate package, updating that package may be enough.
+Available since WP-CLI 3.0.0.
 
 ### OPTIONS
 
@@ -15,7 +15,7 @@ options:
   - connected
   - active
   - installed
-  - not installed
+  - uninstalled
 \---
 
 [\--fields=&lt;fields&gt;]
@@ -36,13 +36,13 @@ options:
 
     # List all connectors
     $ wp connectors list
-    +-----------+-----------------------------------------------+---------------+
-    | name      | description                                   | status        |
-    +-----------+-----------------------------------------------+---------------+
-    | Anthropic | Text generation with Claude.                  | not installed |
-    | Google    | Text and image generation with Gemini...      | not installed |
-    | OpenAI    | Text and image generation with GPT and Dall-E | connected     |
-    +-----------+-----------------------------------------------+---------------+
+    +-----------+-----------+-----------------------------------------------+-------------+
+    | id        | name      | description                                   | status      |
+    +-----------+-----------+-----------------------------------------------+-------------+
+    | anthropic | Anthropic | Text generation with Claude.                  | uninstalled |
+    | google    | Google    | Text and image generation with Gemini...      | uninstalled |
+    | openai    | OpenAI    | Text and image generation with GPT and Dall-E | connected   |
+    +-----------+-----------+-----------------------------------------------+-------------+
 
     # List only connected connectors
     $ wp connectors list --status=connected

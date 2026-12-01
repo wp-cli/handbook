@@ -4,7 +4,7 @@ Lists installed WP-CLI packages.
 
 This command runs on the `before_wp_load` hook, just before the WP load process begins.
 
-> **Note:** The following options are not part of a stable WP-CLI release yet: `--skip-update-check`. To use them now, [switch to the nightly build](https://make.wordpress.org/cli/handbook/guides/installing/#updating-wp-cli) with `wp cli update --nightly`. If you installed the command as a separate package, updating that package may be enough.
+Options added later: `--skip-update-check` (3.0.0).
 
 ### OPTIONS
 

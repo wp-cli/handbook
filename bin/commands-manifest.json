@@ -5,8 +5,7 @@
         "cmd_path": "ability",
         "parent": null,
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "admin": {
         "title": "admin",
@@ -22,8 +21,7 @@
         "cmd_path": "ai",
         "parent": null,
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ai.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command"
     },
     "block": {
         "title": "block",
@@ -31,8 +29,7 @@
         "cmd_path": "block",
         "parent": null,
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "cache": {
         "title": "cache",
@@ -80,8 +77,7 @@
         "cmd_path": "connectors",
         "parent": null,
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/connectors.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command"
     },
     "core": {
         "title": "core",
@@ -161,8 +157,7 @@
         "cmd_path": "font",
         "parent": null,
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "help": {
         "title": "help",
@@ -186,8 +181,7 @@
         "cmd_path": "icon",
         "parent": null,
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/icon.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "import": {
         "title": "import",
@@ -347,8 +341,7 @@
         "cmd_path": "site-health",
         "parent": null,
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/site-health.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/site-health-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/site-health-command"
     },
     "site": {
         "title": "site",
@@ -420,8 +413,7 @@
         "cmd_path": "ability\/can-run",
         "parent": "ability",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability\/can-run.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "ability\/category": {
         "title": "ability category",
@@ -429,8 +421,7 @@
         "cmd_path": "ability\/category",
         "parent": "ability",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability\/category.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "ability\/exists": {
         "title": "ability exists",
@@ -438,8 +429,7 @@
         "cmd_path": "ability\/exists",
         "parent": "ability",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability\/exists.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "ability\/get": {
         "title": "ability get",
@@ -447,8 +437,7 @@
         "cmd_path": "ability\/get",
         "parent": "ability",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "ability\/list": {
         "title": "ability list",
@@ -456,8 +445,7 @@
         "cmd_path": "ability\/list",
         "parent": "ability",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "ability\/run": {
         "title": "ability run",
@@ -465,8 +453,7 @@
         "cmd_path": "ability\/run",
         "parent": "ability",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability\/run.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "ability\/validate": {
         "title": "ability validate",
@@ -474,8 +461,7 @@
         "cmd_path": "ability\/validate",
         "parent": "ability",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability\/validate.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "ai\/check": {
         "title": "ai check",
@@ -483,8 +469,7 @@
         "cmd_path": "ai\/check",
         "parent": "ai",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ai\/check.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command"
     },
     "ai\/generate": {
         "title": "ai generate",
@@ -492,8 +477,7 @@
         "cmd_path": "ai\/generate",
         "parent": "ai",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ai\/generate.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command"
     },
     "ai\/is-supported": {
         "title": "ai is-supported",
@@ -501,8 +485,7 @@
         "cmd_path": "ai\/is-supported",
         "parent": "ai",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ai\/is-supported.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command"
     },
     "ai\/status": {
         "title": "ai status",
@@ -510,8 +493,7 @@
         "cmd_path": "ai\/status",
         "parent": "ai",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ai\/status.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command"
     },
     "block\/binding": {
         "title": "block binding",
@@ -519,8 +501,7 @@
         "cmd_path": "block\/binding",
         "parent": "block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/binding.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/pattern-category": {
         "title": "block pattern-category",
@@ -528,8 +509,7 @@
         "cmd_path": "block\/pattern-category",
         "parent": "block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/pattern-category.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/pattern": {
         "title": "block pattern",
@@ -537,8 +517,7 @@
         "cmd_path": "block\/pattern",
         "parent": "block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/pattern.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/style": {
         "title": "block style",
@@ -546,8 +525,7 @@
         "cmd_path": "block\/style",
         "parent": "block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/style.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/synced-pattern": {
         "title": "block synced-pattern",
@@ -555,8 +533,7 @@
         "cmd_path": "block\/synced-pattern",
         "parent": "block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/synced-pattern.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/template": {
         "title": "block template",
@@ -564,8 +541,7 @@
         "cmd_path": "block\/template",
         "parent": "block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/template.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/type": {
         "title": "block type",
@@ -573,8 +549,7 @@
         "cmd_path": "block\/type",
         "parent": "block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/type.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "cache\/add": {
         "title": "cache add",
@@ -926,8 +901,7 @@
         "cmd_path": "config\/add",
         "parent": "config",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/config\/add.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/config-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/config-command"
     },
     "config\/create": {
         "title": "config create",
@@ -1015,8 +989,7 @@
         "cmd_path": "config\/update",
         "parent": "config",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/config\/update.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/config-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/config-command"
     },
     "connectors\/get": {
         "title": "connectors get",
@@ -1024,8 +997,7 @@
         "cmd_path": "connectors\/get",
         "parent": "connectors",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/connectors\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command"
     },
     "connectors\/list": {
         "title": "connectors list",
@@ -1033,8 +1005,7 @@
         "cmd_path": "connectors\/list",
         "parent": "connectors",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/connectors\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ai-command"
     },
     "core\/check-update-db": {
         "title": "core check-update-db",
@@ -1042,8 +1013,7 @@
         "cmd_path": "core\/check-update-db",
         "parent": "core",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/core\/check-update-db.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/core-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/core-command"
     },
     "core\/check-update": {
         "title": "core check-update",
@@ -1297,12 +1267,28 @@
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/db\/size.md",
         "repo_url": "https:\/\/github.com\/wp-cli\/db-command"
     },
+    "db\/status": {
+        "title": "db status",
+        "slug": "status",
+        "cmd_path": "db\/status",
+        "parent": "db",
+        "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/db\/status.md",
+        "repo_url": "https:\/\/github.com\/wp-cli\/db-command"
+    },
     "db\/tables": {
         "title": "db tables",
         "slug": "tables",
         "cmd_path": "db\/tables",
         "parent": "db",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/db\/tables.md",
+        "repo_url": "https:\/\/github.com\/wp-cli\/db-command"
+    },
+    "db\/users": {
+        "title": "db users",
+        "slug": "users",
+        "cmd_path": "db\/users",
+        "parent": "db",
+        "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/db\/users.md",
         "repo_url": "https:\/\/github.com\/wp-cli\/db-command"
     },
     "embed\/cache": {
@@ -1343,8 +1329,7 @@
         "cmd_path": "font\/collection",
         "parent": "font",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font\/collection.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "font\/face": {
         "title": "font face",
@@ -1352,8 +1337,7 @@
         "cmd_path": "font\/face",
         "parent": "font",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font\/face.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "font\/family": {
         "title": "font family",
@@ -1361,8 +1345,7 @@
         "cmd_path": "font\/family",
         "parent": "font",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font\/family.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "i18n\/audit": {
         "title": "i18n audit",
@@ -1370,8 +1353,7 @@
         "cmd_path": "i18n\/audit",
         "parent": "i18n",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/i18n\/audit.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/i18n-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/i18n-command"
     },
     "i18n\/make-json": {
         "title": "i18n make-json",
@@ -1419,8 +1401,7 @@
         "cmd_path": "icon\/collection",
         "parent": "icon",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/icon\/collection.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "icon\/get": {
         "title": "icon get",
@@ -1428,8 +1409,7 @@
         "cmd_path": "icon\/get",
         "parent": "icon",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/icon\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "icon\/is-registered": {
         "title": "icon is-registered",
@@ -1437,8 +1417,7 @@
         "cmd_path": "icon\/is-registered",
         "parent": "icon",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/icon\/is-registered.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "icon\/list": {
         "title": "icon list",
@@ -1446,8 +1425,7 @@
         "cmd_path": "icon\/list",
         "parent": "icon",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/icon\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "icon\/render": {
         "title": "icon render",
@@ -1455,8 +1433,7 @@
         "cmd_path": "icon\/render",
         "parent": "icon",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/icon\/render.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "language\/core": {
         "title": "language core",
@@ -1544,8 +1521,7 @@
         "cmd_path": "media\/prune",
         "parent": "media",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/media\/prune.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/media-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/media-command"
     },
     "media\/regenerate": {
         "title": "media regenerate",
@@ -1561,8 +1537,7 @@
         "cmd_path": "media\/replace",
         "parent": "media",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/media\/replace.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/media-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/media-command"
     },
     "menu\/create": {
         "title": "menu create",
@@ -1705,8 +1680,7 @@
         "cmd_path": "package\/get",
         "parent": "package",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/package\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/package-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/package-command"
     },
     "package\/install": {
         "title": "package install",
@@ -1722,8 +1696,7 @@
         "cmd_path": "package\/is-installed",
         "parent": "package",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/package\/is-installed.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/package-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/package-command"
     },
     "package\/list": {
         "title": "package list",
@@ -1779,8 +1752,7 @@
         "cmd_path": "plugin\/check-update",
         "parent": "plugin",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/plugin\/check-update.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/extension-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/extension-command"
     },
     "plugin\/deactivate": {
         "title": "plugin deactivate",
@@ -1804,8 +1776,7 @@
         "cmd_path": "plugin\/download",
         "parent": "plugin",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/plugin\/download.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/extension-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/extension-command"
     },
     "plugin\/get": {
         "title": "plugin get",
@@ -1821,8 +1792,7 @@
         "cmd_path": "plugin\/install-dependencies",
         "parent": "plugin",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/plugin\/install-dependencies.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/extension-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/extension-command"
     },
     "plugin\/install": {
         "title": "plugin install",
@@ -1941,8 +1911,7 @@
         "cmd_path": "post\/block",
         "parent": "post",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/create": {
         "title": "post create",
@@ -1998,8 +1967,7 @@
         "cmd_path": "post\/has-block",
         "parent": "post",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/has-block.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/has-blocks": {
         "title": "post has-blocks",
@@ -2007,8 +1975,7 @@
         "cmd_path": "post\/has-blocks",
         "parent": "post",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/has-blocks.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/list": {
         "title": "post list",
@@ -2032,8 +1999,7 @@
         "cmd_path": "post\/revision",
         "parent": "post",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/revision.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/term": {
         "title": "post term",
@@ -2089,6 +2055,14 @@
         "cmd_path": "profile\/queries",
         "parent": "profile",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/profile\/queries.md",
+        "repo_url": "https:\/\/github.com\/wp-cli\/profile-command"
+    },
+    "profile\/requests": {
+        "title": "profile requests",
+        "slug": "requests",
+        "cmd_path": "profile\/requests",
+        "parent": "profile",
+        "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/profile\/requests.md",
         "repo_url": "https:\/\/github.com\/wp-cli\/profile-command"
     },
     "profile\/stage": {
@@ -2254,8 +2228,7 @@
         "cmd_path": "sidebar\/exists",
         "parent": "sidebar",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/sidebar\/exists.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/widget-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/widget-command"
     },
     "sidebar\/get": {
         "title": "sidebar get",
@@ -2263,8 +2236,7 @@
         "cmd_path": "sidebar\/get",
         "parent": "sidebar",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/sidebar\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/widget-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/widget-command"
     },
     "sidebar\/list": {
         "title": "sidebar list",
@@ -2280,8 +2252,7 @@
         "cmd_path": "site-health\/check",
         "parent": "site-health",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/site-health\/check.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/site-health-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/site-health-command"
     },
     "site-health\/info": {
         "title": "site-health info",
@@ -2289,8 +2260,7 @@
         "cmd_path": "site-health\/info",
         "parent": "site-health",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/site-health\/info.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/site-health-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/site-health-command"
     },
     "site-health\/list-info-sections": {
         "title": "site-health list-info-sections",
@@ -2298,8 +2268,7 @@
         "cmd_path": "site-health\/list-info-sections",
         "parent": "site-health",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/site-health\/list-info-sections.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/site-health-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/site-health-command"
     },
     "site-health\/status": {
         "title": "site-health status",
@@ -2307,8 +2276,7 @@
         "cmd_path": "site-health\/status",
         "parent": "site-health",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/site-health\/status.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/site-health-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/site-health-command"
     },
     "site\/activate": {
         "title": "site activate",
@@ -2372,8 +2340,7 @@
         "cmd_path": "site\/get",
         "parent": "site",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/site\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "site\/list": {
         "title": "site list",
@@ -2565,8 +2532,7 @@
         "cmd_path": "term\/prune",
         "parent": "term",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/term\/prune.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "term\/recount": {
         "title": "term recount",
@@ -2606,8 +2572,7 @@
         "cmd_path": "theme\/check-update",
         "parent": "theme",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/theme\/check-update.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/extension-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/extension-command"
     },
     "theme\/delete": {
         "title": "theme delete",
@@ -2631,8 +2596,7 @@
         "cmd_path": "theme\/download",
         "parent": "theme",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/theme\/download.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/extension-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/extension-command"
     },
     "theme\/enable": {
         "title": "theme enable",
@@ -2902,8 +2866,7 @@
         "cmd_path": "user\/privacy-request",
         "parent": "user",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/user\/privacy-request.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "user\/remove-cap": {
         "title": "user remove-cap",
@@ -3031,8 +2994,7 @@
         "cmd_path": "widget\/patch",
         "parent": "widget",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/widget\/patch.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/widget-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/widget-command"
     },
     "widget\/reset": {
         "title": "widget reset",
@@ -3056,8 +3018,7 @@
         "cmd_path": "ability\/category\/exists",
         "parent": "ability\/category",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability\/category\/exists.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "ability\/category\/get": {
         "title": "ability category get",
@@ -3065,8 +3026,7 @@
         "cmd_path": "ability\/category\/get",
         "parent": "ability\/category",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability\/category\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "ability\/category\/list": {
         "title": "ability category list",
@@ -3074,8 +3034,7 @@
         "cmd_path": "ability\/category\/list",
         "parent": "ability\/category",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/ability\/category\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/ability-command"
     },
     "block\/binding\/get": {
         "title": "block binding get",
@@ -3083,8 +3042,7 @@
         "cmd_path": "block\/binding\/get",
         "parent": "block\/binding",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/binding\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/binding\/list": {
         "title": "block binding list",
@@ -3092,8 +3050,7 @@
         "cmd_path": "block\/binding\/list",
         "parent": "block\/binding",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/binding\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/pattern-category\/get": {
         "title": "block pattern-category get",
@@ -3101,8 +3058,7 @@
         "cmd_path": "block\/pattern-category\/get",
         "parent": "block\/pattern-category",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/pattern-category\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/pattern-category\/list": {
         "title": "block pattern-category list",
@@ -3110,8 +3066,7 @@
         "cmd_path": "block\/pattern-category\/list",
         "parent": "block\/pattern-category",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/pattern-category\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/pattern\/get": {
         "title": "block pattern get",
@@ -3119,8 +3074,7 @@
         "cmd_path": "block\/pattern\/get",
         "parent": "block\/pattern",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/pattern\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/pattern\/list": {
         "title": "block pattern list",
@@ -3128,8 +3082,7 @@
         "cmd_path": "block\/pattern\/list",
         "parent": "block\/pattern",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/pattern\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/style\/get": {
         "title": "block style get",
@@ -3137,8 +3090,7 @@
         "cmd_path": "block\/style\/get",
         "parent": "block\/style",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/style\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/style\/list": {
         "title": "block style list",
@@ -3146,8 +3098,7 @@
         "cmd_path": "block\/style\/list",
         "parent": "block\/style",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/style\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/synced-pattern\/create": {
         "title": "block synced-pattern create",
@@ -3155,8 +3106,7 @@
         "cmd_path": "block\/synced-pattern\/create",
         "parent": "block\/synced-pattern",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/synced-pattern\/create.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/synced-pattern\/delete": {
         "title": "block synced-pattern delete",
@@ -3164,8 +3114,7 @@
         "cmd_path": "block\/synced-pattern\/delete",
         "parent": "block\/synced-pattern",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/synced-pattern\/delete.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/synced-pattern\/get": {
         "title": "block synced-pattern get",
@@ -3173,8 +3122,7 @@
         "cmd_path": "block\/synced-pattern\/get",
         "parent": "block\/synced-pattern",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/synced-pattern\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/synced-pattern\/list": {
         "title": "block synced-pattern list",
@@ -3182,8 +3130,7 @@
         "cmd_path": "block\/synced-pattern\/list",
         "parent": "block\/synced-pattern",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/synced-pattern\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/synced-pattern\/update": {
         "title": "block synced-pattern update",
@@ -3191,8 +3138,7 @@
         "cmd_path": "block\/synced-pattern\/update",
         "parent": "block\/synced-pattern",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/synced-pattern\/update.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/template\/export": {
         "title": "block template export",
@@ -3200,8 +3146,7 @@
         "cmd_path": "block\/template\/export",
         "parent": "block\/template",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/template\/export.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/template\/get": {
         "title": "block template get",
@@ -3209,8 +3154,7 @@
         "cmd_path": "block\/template\/get",
         "parent": "block\/template",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/template\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/template\/list": {
         "title": "block template list",
@@ -3218,8 +3162,7 @@
         "cmd_path": "block\/template\/list",
         "parent": "block\/template",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/template\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/type\/exists": {
         "title": "block type exists",
@@ -3227,8 +3170,7 @@
         "cmd_path": "block\/type\/exists",
         "parent": "block\/type",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/type\/exists.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/type\/get": {
         "title": "block type get",
@@ -3236,8 +3178,7 @@
         "cmd_path": "block\/type\/get",
         "parent": "block\/type",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/type\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "block\/type\/list": {
         "title": "block type list",
@@ -3245,8 +3186,7 @@
         "cmd_path": "block\/type\/list",
         "parent": "block\/type",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/block\/type\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/block-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/block-command"
     },
     "cli\/alias\/add": {
         "title": "cli alias add",
@@ -3423,6 +3363,14 @@
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/cron\/schedule\/list.md",
         "repo_url": "https:\/\/github.com\/wp-cli\/cron-command"
     },
+    "db\/users\/create": {
+        "title": "db users create",
+        "slug": "create",
+        "cmd_path": "db\/users\/create",
+        "parent": "db\/users",
+        "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/db\/users\/create.md",
+        "repo_url": "https:\/\/github.com\/wp-cli\/db-command"
+    },
     "embed\/cache\/clear": {
         "title": "embed cache clear",
         "slug": "clear",
@@ -3477,8 +3425,7 @@
         "cmd_path": "font\/collection\/get",
         "parent": "font\/collection",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font\/collection\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "font\/collection\/is-registered": {
         "title": "font collection is-registered",
@@ -3486,8 +3433,7 @@
         "cmd_path": "font\/collection\/is-registered",
         "parent": "font\/collection",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font\/collection\/is-registered.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "font\/collection\/list-categories": {
         "title": "font collection list-categories",
@@ -3495,8 +3441,7 @@
         "cmd_path": "font\/collection\/list-categories",
         "parent": "font\/collection",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font\/collection\/list-categories.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "font\/collection\/list-families": {
         "title": "font collection list-families",
@@ -3504,8 +3449,7 @@
         "cmd_path": "font\/collection\/list-families",
         "parent": "font\/collection",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font\/collection\/list-families.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "font\/collection\/list": {
         "title": "font collection list",
@@ -3513,8 +3457,7 @@
         "cmd_path": "font\/collection\/list",
         "parent": "font\/collection",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font\/collection\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "font\/face\/install": {
         "title": "font face install",
@@ -3522,8 +3465,7 @@
         "cmd_path": "font\/face\/install",
         "parent": "font\/face",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font\/face\/install.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "font\/family\/install": {
         "title": "font family install",
@@ -3531,8 +3473,7 @@
         "cmd_path": "font\/family\/install",
         "parent": "font\/family",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/font\/family\/install.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "icon\/collection\/get": {
         "title": "icon collection get",
@@ -3540,8 +3481,7 @@
         "cmd_path": "icon\/collection\/get",
         "parent": "icon\/collection",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/icon\/collection\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "icon\/collection\/is-registered": {
         "title": "icon collection is-registered",
@@ -3549,8 +3489,7 @@
         "cmd_path": "icon\/collection\/is-registered",
         "parent": "icon\/collection",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/icon\/collection\/is-registered.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "icon\/collection\/list": {
         "title": "icon collection list",
@@ -3558,8 +3497,7 @@
         "cmd_path": "icon\/collection\/list",
         "parent": "icon\/collection",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/icon\/collection\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "language\/core\/activate": {
         "title": "language core activate",
@@ -3703,8 +3641,7 @@
         "cmd_path": "menu\/item\/add-post-type-archive",
         "parent": "menu\/item",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/menu\/item\/add-post-type-archive.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "menu\/item\/add-post": {
         "title": "menu item add-post",
@@ -3736,8 +3673,7 @@
         "cmd_path": "menu\/item\/get",
         "parent": "menu\/item",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/menu\/item\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "menu\/item\/list": {
         "title": "menu item list",
@@ -3872,8 +3808,7 @@
         "cmd_path": "post\/block\/clone",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/clone.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/count": {
         "title": "post block count",
@@ -3881,8 +3816,7 @@
         "cmd_path": "post\/block\/count",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/count.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/export": {
         "title": "post block export",
@@ -3890,8 +3824,7 @@
         "cmd_path": "post\/block\/export",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/export.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/extract": {
         "title": "post block extract",
@@ -3899,8 +3832,7 @@
         "cmd_path": "post\/block\/extract",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/extract.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/get": {
         "title": "post block get",
@@ -3908,8 +3840,7 @@
         "cmd_path": "post\/block\/get",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/get.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/import": {
         "title": "post block import",
@@ -3917,8 +3848,7 @@
         "cmd_path": "post\/block\/import",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/import.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/insert": {
         "title": "post block insert",
@@ -3926,8 +3856,7 @@
         "cmd_path": "post\/block\/insert",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/insert.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/list": {
         "title": "post block list",
@@ -3935,8 +3864,7 @@
         "cmd_path": "post\/block\/list",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/move": {
         "title": "post block move",
@@ -3944,8 +3872,7 @@
         "cmd_path": "post\/block\/move",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/move.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/parse": {
         "title": "post block parse",
@@ -3953,8 +3880,7 @@
         "cmd_path": "post\/block\/parse",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/parse.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/remove": {
         "title": "post block remove",
@@ -3962,8 +3888,7 @@
         "cmd_path": "post\/block\/remove",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/remove.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/render": {
         "title": "post block render",
@@ -3971,8 +3896,7 @@
         "cmd_path": "post\/block\/render",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/render.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/replace": {
         "title": "post block replace",
@@ -3980,8 +3904,7 @@
         "cmd_path": "post\/block\/replace",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/replace.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/block\/update": {
         "title": "post block update",
@@ -3989,8 +3912,7 @@
         "cmd_path": "post\/block\/update",
         "parent": "post\/block",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/block\/update.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/meta\/add": {
         "title": "post meta add",
@@ -4069,8 +3991,7 @@
         "cmd_path": "post\/revision\/diff",
         "parent": "post\/revision",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/revision\/diff.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/revision\/prune": {
         "title": "post revision prune",
@@ -4078,8 +3999,7 @@
         "cmd_path": "post\/revision\/prune",
         "parent": "post\/revision",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/revision\/prune.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/revision\/restore": {
         "title": "post revision restore",
@@ -4087,8 +4007,7 @@
         "cmd_path": "post\/revision\/restore",
         "parent": "post\/revision",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/post\/revision\/restore.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "post\/term\/add": {
         "title": "post term add",
@@ -4492,8 +4411,7 @@
         "cmd_path": "user\/privacy-request\/complete",
         "parent": "user\/privacy-request",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/user\/privacy-request\/complete.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "user\/privacy-request\/create": {
         "title": "user privacy-request create",
@@ -4501,8 +4419,7 @@
         "cmd_path": "user\/privacy-request\/create",
         "parent": "user\/privacy-request",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/user\/privacy-request\/create.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "user\/privacy-request\/delete": {
         "title": "user privacy-request delete",
@@ -4510,8 +4427,7 @@
         "cmd_path": "user\/privacy-request\/delete",
         "parent": "user\/privacy-request",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/user\/privacy-request\/delete.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "user\/privacy-request\/erase": {
         "title": "user privacy-request erase",
@@ -4519,8 +4435,7 @@
         "cmd_path": "user\/privacy-request\/erase",
         "parent": "user\/privacy-request",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/user\/privacy-request\/erase.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "user\/privacy-request\/export": {
         "title": "user privacy-request export",
@@ -4528,8 +4443,7 @@
         "cmd_path": "user\/privacy-request\/export",
         "parent": "user\/privacy-request",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/user\/privacy-request\/export.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "user\/privacy-request\/list": {
         "title": "user privacy-request list",
@@ -4537,8 +4451,7 @@
         "cmd_path": "user\/privacy-request\/list",
         "parent": "user\/privacy-request",
         "markdown_source": "https:\/\/github.com\/wp-cli\/handbook\/blob\/main\/commands\/user\/privacy-request\/list.md",
-        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command",
-        "unreleased": true
+        "repo_url": "https:\/\/github.com\/wp-cli\/entity-command"
     },
     "user\/session\/destroy": {
         "title": "user session destroy",

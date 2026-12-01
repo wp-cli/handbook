@@ -4,7 +4,7 @@ Gets information about an installed WP-CLI package.
 
 This command runs on the `before_wp_load` hook, just before the WP load process begins.
 
-> **Note:** This command is not part of a stable WP-CLI release yet. To use it now, [switch to the nightly build](https://make.wordpress.org/cli/handbook/guides/installing/#updating-wp-cli) with `wp cli update --nightly`. If you installed the command as a separate package, updating that package may be enough.
+Available since WP-CLI 3.0.0.
 
 ### OPTIONS
 

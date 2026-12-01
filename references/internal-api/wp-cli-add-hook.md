@@ -28,7 +28,7 @@ WP-CLI hooks include:
 * `after_add_command:<command>` - After the command was added.
 * `before_invoke:<command>` (1) - Just before a command is invoked.
 * `after_invoke:<command>` (1) - Just after a command is invoked.
-* `find_command_to_run_pre` - Just before WP-CLI finds the command to run.
+* `find_command_to_run_pre` (1) - Just before WP-CLI finds the command to run.
 * `unregistered_command_hint` (2) - Filters the hint shown for a command
   that is not registered.
 * `before_registering_contexts` (1) - Before the contexts are registered.
@@ -41,7 +41,9 @@ WP-CLI hooks include:
 
 The parentheses behind the hook name denote the number of arguments
 being passed into the hook. For such hooks, the callback should return
-the first argument again, making them work like a WP filter.
+the first argument again, making them work like a WP filter. The exception
+is `find_command_to_run_pre`, which works like a WP action: every callback
+receives the same arguments, and return values are ignored.
 
 WP-CLI commands can create their own hooks with `WP_CLI::do_hook()`.
 

@@ -4,9 +4,7 @@ Uninstalls a WP-CLI package.
 
 This command runs on the `before_wp_load` hook, just before the WP load process begins.
 
-> **Note:** The following options are not part of a stable WP-CLI release yet: `--interaction`. To use them now, [switch to the nightly build](https://make.wordpress.org/cli/handbook/guides/installing/#updating-wp-cli) with `wp cli update --nightly`. If you installed the command as a separate package, updating that package may be enough.
-
-Options added later: `--insecure` (2.6.0).
+Options added later: `--insecure` (2.6.0), `--interaction` (3.0.0).
 
 ### OPTIONS
 
