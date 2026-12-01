@@ -2,7 +2,7 @@
 
 Gets details about a specific AI connector.
 
-> **Note:** This command is not part of a stable WP-CLI release yet. To use it now, [switch to the nightly build](https://make.wordpress.org/cli/handbook/guides/installing/#updating-wp-cli) with `wp cli update --nightly`. If you installed the command as a separate package, updating that package may be enough.
+Available since WP-CLI 3.0.0.
 
 ### OPTIONS
 
@@ -32,6 +32,7 @@ options:
     +-----------------+-----------------------------------------------+
     | Field           | Value                                         |
     +-----------------+-----------------------------------------------+
+    | id              | openai                                        |
     | name            | OpenAI                                        |
     | description     | Text and image generation with GPT and Dall-E |
     | status          | connected                                     |

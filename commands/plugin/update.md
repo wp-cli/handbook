@@ -4,9 +4,7 @@ Updates one or more plugins.
 
 **Alias:** `upgrade`
 
-> **Note:** The following options are not part of a stable WP-CLI release yet: `--auto-update-indicated`, `--include-vcs`. To use them now, [switch to the nightly build](https://make.wordpress.org/cli/handbook/guides/installing/#updating-wp-cli) with `wp cli update --nightly`. If you installed the command as a separate package, updating that package may be enough.
-
-Options added later: `--insecure` (2.5.0).
+Options added later: `--insecure` (2.5.0), `--auto-update-indicated` (3.0.0), `--include-vcs` (3.0.0).
 
 ### OPTIONS
 

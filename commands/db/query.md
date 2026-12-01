@@ -4,8 +4,7 @@ Executes a SQL query against the database.
 
 This command runs on the `after_wp_config_load` hook, after wp-config.php has been loaded into scope.
 
-Executes an arbitrary SQL query using `DB_HOST`, `DB_NAME`, `DB_USER`
- and `DB_PASSWORD` database credentials specified in wp-config.php.
+Executes an arbitrary SQL query using `DB_HOST`, `DB_NAME`, `DB_USER` and `DB_PASSWORD` database credentials specified in wp-config.php. If MySQL/MariaDB client binaries are not available, falls back to executing queries via WordPress's `wpdb`.
 
 Use the `--skip-column-names` MySQL argument to exclude the headers from a SELECT query. Pipe the output to remove the ASCII table entirely.
 

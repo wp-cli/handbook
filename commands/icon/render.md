@@ -2,7 +2,7 @@
 
 Renders the SVG markup of a registered icon.
 
-> **Note:** This command is not part of a stable WP-CLI release yet. To use it now, [switch to the nightly build](https://make.wordpress.org/cli/handbook/guides/installing/#updating-wp-cli) with `wp cli update --nightly`. If you installed the command as a separate package, updating that package may be enough.
+Available since WP-CLI 3.0.0.
 
 Unlike `wp icon get <name> --field=content`, which prints the icon as it was registered, this applies the same sizing and accessibility attributes that WordPress applies when rendering the icon on the front end.
 

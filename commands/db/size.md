@@ -2,9 +2,11 @@
 
 Displays the database name and size.
 
-Options added later: `--decimals` (2.6.0), `--order` (2.7.0), `--orderby` (2.7.0).
+Options added later: `--fields` (3.0.0), `--decimals` (2.6.0), `--order` (2.7.0), `--orderby` (2.7.0).
 
 Display the database name and size for `DB_NAME` specified in wp-config.php. The size defaults to a human-readable number.
+
+The reported size is the sum of the data and the index size. Both can be displayed separately by adding them to `--fields`. For SQLite, the database size is the size of the database file, which also includes overhead such as free pages.
 
 Available size formats include:
 * b (bytes)
@@ -52,6 +54,9 @@ options:
 [\--human-readable]
 : Display database sizes in human readable formats.
 
+[\--fields=&lt;fields&gt;]
+: Get a specific subset of the fields.
+
 [\--format=&lt;format&gt;]
 : Render output in a particular format.
 \---
@@ -69,7 +74,7 @@ options:
 : List all the tables in a multisite install.
 
 [\--decimals=&lt;decimals&gt;]
-: Number of digits after decimal point. Defaults to 0.
+: Number of digits after decimal point. Defaults to 0, or 2 when using --human-readable.
 
 [\--all-tables-with-prefix]
 : List all tables that match the table prefix even if not registered on $wpdb. Overrides --network.
@@ -94,6 +99,18 @@ options:
   - name
   - size
 \---
+
+### AVAILABLE FIELDS
+
+These fields will be displayed by default:
+
+* Name
+* Size
+
+These fields are optionally available:
+
+* Data
+* Index
 
 ### EXAMPLES
 
@@ -121,6 +138,13 @@ options:
     | wp_termmeta           | 48 KB |
     | wp_commentmeta        | 48 KB |
     +-----------------------+-------+
+
+    $ wp db size --fields=Name,Data,Index,Size --human-readable
+    +-------------------+---------+--------+---------+
+    | Name              |    Data |  Index |    Size |
+    +-------------------+---------+--------+---------+
+    | wordpress_default | 3.43 GB | 2.8 GB | 6.23 GB |
+    +-------------------+---------+--------+---------+
 
     $ wp db size --size_format=b
     5865472

@@ -6,7 +6,7 @@ This command runs on the `after_wp_config_load` hook, after wp-config.php has be
 
 This is an alias for `wp db export`.
 
-Runs `mysqldump` utility using `DB_HOST`, `DB_NAME`, `DB_USER` and `DB_PASSWORD` database credentials specified in wp-config.php. Accepts any valid [`mysqldump` flags](https://dev.mysql.com/doc/en/mysqldump.html#mysqldump-option-summary).
+Runs `mysqldump` utility using `DB_HOST`, `DB_NAME`, `DB_USER` and `DB_PASSWORD` database credentials specified in wp-config.php. Accepts any valid [`mysqldump` flags](https://dev.mysql.com/doc/en/mysqldump.html#mysqldump-option-summary). Requires `mysqldump` or `mariadb-dump` client binary to be available.
 
 ### OPTIONS
 
@@ -29,6 +29,10 @@ See the [argument syntax](https://make.wordpress.org/cli/handbook/references/arg
 
 [\--exclude_tables=&lt;tables&gt;]
 : The comma separated list of specific tables that should be skipped from exporting. Excluding this parameter will export all tables in the database.
+
+[\--exclude_tables_data=&lt;tables&gt;]
+: The comma separated list of specific tables for which only the structure will be exported. Excluding this parameter will export data for all tables in the export.
+  Requires a dump client that supports --ignore-table-data (mariadb-dump from MariaDB 10.1.45, 10.2.32, 10.3.23, 10.4.13, 10.5.3 or later); MySQL's mysqldump does not. Cannot be combined with --tables.
 
 [\--include-tablespaces]
 : Skips adding the default --no-tablespaces option to mysqldump.
@@ -75,6 +79,10 @@ See the [argument syntax](https://make.wordpress.org/cli/handbook/references/arg
 
     # Skip all tables matching prefix from the exported database
     $ wp db export --exclude_tables=$(wp db tables --all-tables-with-prefix --format=csv)
+    Success: Exported to 'wordpress_dbase-db72bb5.sql'.
+
+    # Skip data of certain tables from the exported database
+    $ wp db export --exclude_tables_data=wp_actionscheduler_logs
     Success: Exported to 'wordpress_dbase-db72bb5.sql'.
 
     # Export database to STDOUT.
