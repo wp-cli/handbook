@@ -98,6 +98,7 @@ In alphabetical order:
 * [Wannafind](https://www.wannafind.dk)
 * [Webiost](https://webiost.com)
 * [WebQuickster](https://www.webquickster.com/)
+* [Weeny Cloud](https://weeny.cloud/recipes/wordpress#run-wp-cli)
 * [WNPower Hosting](https://www.wnpower.com/)
 * [WordPress.com](https://wordpress.com/)
 * [WP Engine.com](https://wpengine.com)
