@@ -15,6 +15,8 @@ WP-CLI offers the command `wp --info`, which provides you with a lot of informat
 * where to find global and project configuration files for WP-CLI and
 * which version of WP-CLI you use.
 
+After a PHP upgrade, compare the PHP version in `wp --info` with **Tools > Site Health > Info > Server > PHP version** in the site's WordPress dashboard. The web server and WP-CLI can use different PHP installations. If only the command line shows the old version, check the **PHP binary** path in `wp --info` and see [Using a custom PHP binary](https://make.wordpress.org/cli/handbook/installing/#using-a-custom-php-binary).
+
 ### What should I do, before I start debugging issues?
 
 Before you start to debug issues, make sure you are using the latest version of WP-CLI. The latest version may already have solved an issue you experience. The command `wp cli update` will upgrade your WP-CLI version or confirm you already use the latest version. If the installation hangs, please ensure that you are allowed to connect to GitHub using SSL (port 443) and git (port 9418) for outbound connections.
