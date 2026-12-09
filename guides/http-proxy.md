@@ -4,11 +4,11 @@ When running WP-CLI in restricted network environments or behind corporate firew
 
 WP-CLI and WordPress core use the Requests HTTP library for performing remote HTTP requests. WP-CLI has no HTTP proxy setting of its own, but when PHP's cURL extension sends a request, cURL reads some standard proxy environment variables itself: HTTPS requests go through a proxy set in `https_proxy` or `HTTPS_PROXY`, and hosts listed in `no_proxy` or `NO_PROXY` connect directly.
 
-To configure an HTTP proxy for WP-CLI, you can use the community package [`ekamran/wp-cli-http-proxy-command`](https://github.com/ekamran/wp-cli-http-proxy-command) (recommended for WordPress core requests and WP-CLI's own HTTP requests), or manually configure WordPress core proxy constants in a bootstrap file.
+To configure an HTTP proxy for WP-CLI, you can use the community package [`ekamran/http-proxy-command`](https://github.com/ekamran/http-proxy-command) (recommended for WordPress core requests and WP-CLI's own HTTP requests), or manually configure WordPress core proxy constants in a bootstrap file.
 
 ## Using the HTTP Proxy Package (Recommended)
 
-The [`ekamran/wp-cli-http-proxy-command`](https://github.com/ekamran/wp-cli-http-proxy-command) community package configures the proxy for both WordPress core HTTP requests and WP-CLI's own HTTP requests made through `WP_CLI\Utils\http_request()`, such as `wp core verify-checksums`.
+The [`ekamran/http-proxy-command`](https://github.com/ekamran/http-proxy-command) community package configures the proxy for both WordPress core HTTP requests and WP-CLI's own HTTP requests made through `WP_CLI\Utils\http_request()`, such as `wp core verify-checksums`.
 
 > Note: The package requires WP-CLI 2.12.0 or newer.
 
@@ -17,13 +17,15 @@ The [`ekamran/wp-cli-http-proxy-command`](https://github.com/ekamran/wp-cli-http
 Install the package using the `wp package install` command:
 
 ```bash
-wp package install ekamran/wp-cli-http-proxy-command:@stable
+wp package install ekamran/http-proxy-command:@stable
 ```
+
+WP-CLI 3.0 installs the package from Packagist. WP-CLI 2.12 installs it from GitHub through GitHub's API, which allows 60 requests an hour per IP address without a token. If `:@stable` fails there with "Could not guess stable version", wait for the limit to reset, or use WP-CLI 3.0.
 
 If the machine can reach the internet only through the proxy, set `https_proxy` when you run this command and any other `wp package` command (see Limitations below):
 
 ```bash
-https_proxy=http://proxy.example.com:8080 wp package install ekamran/wp-cli-http-proxy-command:@stable
+https_proxy=http://proxy.example.com:8080 wp package install ekamran/http-proxy-command:@stable
 ```
 
 ### Configuration
@@ -126,7 +128,11 @@ wp --skip-packages core update
 
 ### Limitations
 
-Composer-backed `wp package` commands, including `browse`, `list`, `install`, and `update`, use a separate HTTP client. Their network requests are not configured by this package.
+WP-CLI does not load installed packages for `wp package` commands, such as `browse`, `list`, `install`, and `update`, so this package configures none of their requests. Composer, which these commands use, reads the standard proxy environment variables itself, so set `https_proxy` for them as shown in Installation above.
+
+WordPress looks up the IP address of the download host before it downloads a plugin, theme or translation, even when a proxy sends the request (`wp_safe_remote_get()`). On a machine that cannot resolve public hostnames, such as `downloads.wordpress.org`, these commands fail with `A valid URL was not provided.`: `wp plugin install`, `wp plugin update`, `wp theme install` and `wp language core install`. `wp core download`, `wp core update` and the checksum commands still work. Such a machine needs DNS for public hostnames.
+
+The package's README covers [proxy logins](https://github.com/ekamran/http-proxy-command#proxy-logins) (Basic, Digest and NTLM), [proxies that inspect HTTPS](https://github.com/ekamran/http-proxy-command#https-inspection), and [troubleshooting](https://github.com/ekamran/http-proxy-command#troubleshooting).
 
 ## Manual Configuration (WordPress Core Only)
 
@@ -189,7 +195,7 @@ PHP
 
 This `extra-php` approach only applies to the generated `wp-config.php` at install time. It does not configure WP-CLI's own HTTP requests and is not suitable for existing installs unless you add the constants manually.
 
-> Note: This manual approach only defines the constants that WordPress core uses for its own HTTP requests. WP-CLI's own HTTP requests do not use them. To route those through the proxy as well, use the [`ekamran/wp-cli-http-proxy-command`](https://github.com/ekamran/wp-cli-http-proxy-command) package. Neither approach covers `wp package` commands (see Limitations above).
+> Note: This manual approach only defines the constants that WordPress core uses for its own HTTP requests. WP-CLI's own HTTP requests do not use them. To route those through the proxy as well, use the [`ekamran/http-proxy-command`](https://github.com/ekamran/http-proxy-command) package. Neither approach covers `wp package` commands (see Limitations above).
 
 ## Related Documentation
 
