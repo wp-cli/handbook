@@ -15,7 +15,7 @@ WP-CLI offers the command `wp --info`, which provides you with a lot of informat
 * where to find global and project configuration files for WP-CLI and
 * which version of WP-CLI you use.
 
-After a PHP upgrade, compare the PHP version in `wp --info` with **Tools > Site Health > Info > Server > PHP version** in the site's WordPress dashboard. The web server and WP-CLI can use different PHP installations. If only the command line shows the old version, check the **PHP binary** path in `wp --info` and see [Using a custom PHP binary](https://make.wordpress.org/cli/handbook/installing/#using-a-custom-php-binary).
+If a WP-CLI command reports that WordPress requires a newer PHP version but the site loads in your browser, run `wp --info`. Compare its **PHP version** with **Tools > Site Health > Info > Server > PHP version** in the WordPress dashboard. If only WP-CLI uses the older version, check the **PHP binary** path in `wp --info` and follow [Using a custom PHP binary](https://make.wordpress.org/cli/handbook/installing/#using-a-custom-php-binary).
 
 ### What should I do, before I start debugging issues?
 
