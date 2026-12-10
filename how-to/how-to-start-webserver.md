@@ -26,3 +26,20 @@ If you want to specify a different port number or host, you can pass them to the
 
 The command above will start the webserver and listen for requests on http://192.168.0.4:9090.
 You can open the browser and visit the page to access your WordPress installation.
+
+### Troubleshooting
+
+If the server reports that the address is already in use, another process may
+already be listening on that host and port. Stop the earlier `wp server` process
+with `Ctrl-C` in its terminal, or choose an unused port:
+
+```sh
+wp server --port=8081
+```
+
+Open http://localhost:8081 when using this example. Keep the terminal running
+while using the site; pressing `Ctrl-C` stops the server.
+
+If requests depend on rules in `.htaccess`, use a web server that supports those
+rules. PHP's built-in server does not read `.htaccess`, so starting `wp server`
+does not apply custom redirects or access restrictions from that file.
