@@ -10,7 +10,7 @@ To configure an HTTP proxy for WP-CLI, you can use the community package [`ekamr
 
 The [`ekamran/http-proxy-command`](https://github.com/ekamran/http-proxy-command) community package configures the proxy for both WordPress core HTTP requests and WP-CLI's own HTTP requests made through `WP_CLI\Utils\http_request()`, such as `wp core verify-checksums`.
 
-> Note: The package requires WP-CLI 2.12.0 or newer.
+> Note: The package requires WP-CLI 2.12.0 or newer and PHP 7.2.24 or newer.
 
 ### Installation
 
@@ -69,6 +69,19 @@ http-proxy:
 ```
 
 > Warning: Do not commit proxy credentials to source control. Use an untracked configuration file (for example `wp-cli.local.yml`), restrict file permissions, or inject credentials through your deployment environment.
+
+WP-CLI reads only one project configuration file, so a `wp-cli.local.yml` next to `wp-cli.yml` is used instead of it. To keep `wp-cli.yml` and add only the credentials, inherit it and merge the `http-proxy` settings:
+
+```yaml
+_:
+  inherit: wp-cli.yml
+  merge: true
+http-proxy:
+  username: proxy-user
+  password: proxy-password
+```
+
+Without `merge: true`, this `http-proxy` block replaces the one in `wp-cli.yml`, and the proxy URL is lost.
 
 ### Using Environment Variables
 
