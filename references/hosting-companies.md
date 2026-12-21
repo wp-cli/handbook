@@ -16,7 +16,7 @@ In alphabetical order:
 * [Bluehost](https://www.bluehost.com/)
 * [Cyberfusion](https://cyberfusion.io)
 * [Hypernode](https://www.hypernode.com/nl/)
-* [CloudHostWorld](https://www.cloudhostworld.com)
+* [CloudHostWorld](https://cloudhostworld.com/)
 * [Cloudways](https://www.cloudways.com/en/)
 * [Convesio](https://convesio.com)
 * [CrockyHost](https://crocky.host/)
