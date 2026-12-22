@@ -847,8 +847,6 @@ EOT;
 
 			$parent = ! empty( $path ) ? end( $path ) : null;
 
-			$path = implode( '/', $path );
-
 			$slug = $file->getBasename( '.md' );
 
 			$title    = '';
@@ -1004,7 +1002,7 @@ EOT;
 
 			// Escape `--` so that it doesn't get converted into `&mdash;`.
 			$docs = preg_replace( '/^(\[?)--/m', '\1\--', $docs );
-			$docs = preg_replace( '/^\s\s--/m', '  \1\--', $docs );
+			$docs = preg_replace( '/^(\s\s)--/m', '\1\--', $docs );
 
 			// Remove word wrapping from docs
 			// Match words, '().,;', and --arg before/after the newline.
