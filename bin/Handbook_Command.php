@@ -12,6 +12,11 @@ use WP_CLI\Utils;
 
 /**
  * @when before_wp_load
+ *
+ * @phpstan-type ParsedPhpDoc array{description: string, short_description?: string, long_description?: string, behat_step?: string, parameters: array<string, array<int, array<int, string>>>}
+ * @phpstan-type ApiRepresentation array{phpdoc: ParsedPhpDoc, type: string, signature: string, short_name: string, full_name: string, class: string, api_slug?: string}
+ * @phpstan-type CommandDump array{name: string, description: string, longdesc: string, hook: string|false, alias?: string, synopsis?: string, subcommands?: list<array<string, mixed>>}
+ * @phpstan-type ParamSpec array{runtime: string|bool, desc?: string, deprecated?: string|bool}
  */
 class Handbook_Command {
 	/**
@@ -109,8 +114,8 @@ class Handbook_Command {
 			'|'    => '-',
 		];
 		$full_name    = strtolower( str_replace( array_keys( $replacements ), array_values( $replacements ), $full_name ) );
-		$full_name    = preg_replace( '/[^a-zA-Z0-9-]/', '', $full_name );
-		$full_name    = preg_replace( '/-+/', '-', $full_name );
+		$full_name    = (string) preg_replace( '/[^a-zA-Z0-9-]/', '', $full_name );
+		$full_name    = (string) preg_replace( '/-+/', '-', $full_name );
 		$full_name    = trim( $full_name, '-' );
 		return $full_name;
 	}
@@ -292,7 +297,8 @@ EOT;
 	 */
 	public function gen_commands( $args, $assoc_args ) {
 		// Check invoked with packages directory set to `bin/packages'.
-		if ( ! preg_match( '/bin\/packages\/?$/', getenv( 'WP_CLI_PACKAGES_DIR' ) ) ) {
+		$packages_dir = getenv( 'WP_CLI_PACKAGES_DIR' );
+		if ( false === $packages_dir || ! preg_match( '/bin\/packages\/?$/', $packages_dir ) ) {
 			WP_CLI::error( "Needs to be invoked on the target WP-CLI with 'WP_CLI_PACKAGES_DIR=bin/packages'." );
 		}
 
@@ -306,17 +312,20 @@ EOT;
 			WP_CLI::error( sprintf( "Install non-bundled packages by running '%s' first.", 'bin/install_packages.sh' ) );
 		}
 
-		self::$command_history = self::load_command_history();
+		$command_history       = self::load_command_history();
+		self::$command_history = $command_history;
 
 		$stable_phar = Utils\get_flag_value( $assoc_args, 'stable-phar' );
 		if ( $stable_phar ) {
 			self::load_stable_reference( $stable_phar );
-			self::record_command_history( self::$command_history, (string) self::$stable_version, (array) self::$stable_commands );
-			self::save_command_history( self::$command_history );
+			self::record_command_history( $command_history, (string) self::$stable_version, (array) self::$stable_commands );
+			self::save_command_history( $command_history );
+			self::$command_history = $command_history;
 		}
 
 		self::empty_dir( self::get_handbook_path() . '/commands/' );
 
+		/** @var array{subcommands: list<CommandDump>}|null $wp */
 		$wp = WP_CLI::runcommand(
 			'cli cmd-dump',
 			[
@@ -325,6 +334,9 @@ EOT;
 				'parse'  => 'json',
 			]
 		);
+		if ( ! is_array( $wp ) ) {
+			WP_CLI::error( 'Could not dump commands.' );
+		}
 
 		$verbose = Utils\get_flag_value( $assoc_args, 'verbose', false );
 
@@ -410,6 +422,7 @@ EOT;
 
 		$commands = [];
 		foreach ( $dump['subcommands'] as $cmd ) {
+			/** @var array<string, mixed> $cmd */
 			self::flatten_cmd_dump( $cmd, [], $commands );
 		}
 
@@ -471,17 +484,19 @@ EOT;
 	 * @return void
 	 */
 	private static function flatten_cmd_dump( $cmd, $parent, &$out ) { // phpcs:ignore Universal.NamingConventions.NoReservedKeywordParameterNames.parentFound
-		$synopsis = isset( $cmd['synopsis'] ) ? (string) $cmd['synopsis'] : '';
+		$name     = isset( $cmd['name'] ) && is_scalar( $cmd['name'] ) ? (string) $cmd['name'] : '';
+		$synopsis = isset( $cmd['synopsis'] ) && is_scalar( $cmd['synopsis'] ) ? (string) $cmd['synopsis'] : '';
 		$options  = [
 			'options' => self::get_option_names( $synopsis ),
 			'generic' => in_array( 'generic', array_column( WP_CLI\SynopsisParser::parse( $synopsis ), 'type' ), true ),
 		];
 
-		$out[ implode( ' ', array_merge( $parent, [ (string) $cmd['name'] ] ) ) ] = $options;
+		$out[ implode( ' ', array_merge( $parent, [ $name ] ) ) ] = $options;
 
 		if ( isset( $cmd['subcommands'] ) && is_array( $cmd['subcommands'] ) ) {
 			foreach ( $cmd['subcommands'] as $subcmd ) {
-				self::flatten_cmd_dump( $subcmd, array_merge( $parent, [ (string) $cmd['name'] ] ), $out );
+				/** @var array<string, mixed> $subcmd */
+				self::flatten_cmd_dump( $subcmd, array_merge( $parent, [ $name ] ), $out );
 			}
 		}
 	}
@@ -497,10 +512,12 @@ EOT;
 	private static function get_option_names( $synopsis ) {
 		$options = [];
 		foreach ( WP_CLI\SynopsisParser::parse( $synopsis ) as $param ) {
-			if ( in_array( $param['type'], [ 'assoc', 'flag' ], true ) && isset( $param['name'] ) ) {
+			if ( in_array( $param['type'], [ 'assoc', 'flag' ], true ) && isset( $param['name'] ) && is_string( $param['name'] ) ) {
 				$options[] = '--' . $param['name'];
 				foreach ( isset( $param['aliases'] ) ? (array) $param['aliases'] : [] as $alias ) {
-					$options[] = '--' . $alias;
+					if ( is_string( $alias ) ) {
+						$options[] = '--' . $alias;
+					}
 				}
 			}
 		}
@@ -560,6 +577,7 @@ EOT;
 				'commands' => [],
 			];
 		}
+		/** @var array{baseline: string|null, commands: array<string, array{since: string, generic: bool, options: array<string, string>}>} $history */
 		return $history;
 	}
 
@@ -689,16 +707,19 @@ EOT;
 				// @phpstan-ignore method.deprecated
 				$when_invoked->setAccessible( true );
 			}
-			$closure            = $when_invoked->getValue( $command );
-			$closure_reflection = new \ReflectionFunction( $closure );
-			// PHP stores use clause arguments of closures as static variables internally - see https://bugs.php.net/bug.php?id=71250
-			$static = $closure_reflection->getStaticVariables();
+			$closure = $when_invoked->getValue( $command );
+			$static  = [];
+			if ( $closure instanceof \Closure || is_string( $closure ) ) {
+				$closure_reflection = new \ReflectionFunction( $closure );
+				// PHP stores use clause arguments of closures as static variables internally - see https://bugs.php.net/bug.php?id=71250
+				$static = $closure_reflection->getStaticVariables();
+			}
 			if ( isset( $static['callable'] ) ) {
 				// See `CommandFactory::create_subcommand()`.
-				if ( is_array( $static['callable'] ) && isset( $static['callable'][0] ) ) {
+				if ( is_array( $static['callable'] ) && isset( $static['callable'][0] ) && ( is_object( $static['callable'][0] ) || ( is_string( $static['callable'][0] ) && class_exists( $static['callable'][0] ) ) ) ) {
 					$reflection_class = new \ReflectionClass( $static['callable'][0] );
 					$filename         = $reflection_class->getFileName();
-				} elseif ( is_callable( $static['callable'] ) ) {
+				} elseif ( is_callable( $static['callable'] ) && ( $static['callable'] instanceof \Closure || is_string( $static['callable'] ) ) ) {
 					$reflection_func = new \ReflectionFunction( $static['callable'] );
 					$filename        = $reflection_func->getFileName();
 				}
@@ -745,11 +766,15 @@ EOT;
 			self::update_commands_data( $command, $commands_data, $command->get_name() );
 		}
 		foreach ( $paths as $path ) {
-			foreach ( glob( $path ) as $file ) {
+			$files = glob( $path );
+			if ( false === $files ) {
+				continue;
+			}
+			foreach ( $files as $file ) {
 				$slug     = basename( $file, '.md' );
 				$cmd_path = str_replace( [ self::get_handbook_path() . '/commands/', '.md' ], '', $file );
 				$title    = '';
-				$contents = file_get_contents( $file );
+				$contents = (string) file_get_contents( $file );
 				if ( preg_match( '/^#\swp\s(.+)/', $contents, $matches ) ) {
 					$title = $matches[1];
 				}
@@ -836,6 +861,7 @@ EOT;
 		);
 
 		foreach ( $files as $file ) {
+			/** @var \SplFileInfo $file */
 			if ( $file->isDir() ) {
 				continue;
 			}
@@ -850,7 +876,7 @@ EOT;
 			$slug = $file->getBasename( '.md' );
 
 			$title    = '';
-			$contents = file_get_contents( $file->getPathname() );
+			$contents = (string) file_get_contents( $file->getPathname() );
 			if ( preg_match( '/^#\s(.+)/', $contents, $matches ) ) {
 				$title = $matches[1];
 			}
@@ -872,7 +898,7 @@ EOT;
 	}
 
 	/**
-	 * @return array<int,array{phpdoc: array<string, mixed>, type: string, signature: string, short_name: string, full_name: string, class: string, api_slug?: string}>
+	 * @return array<int, ApiRepresentation>
 	 */
 	private function get_internal_apis() {
 		$apis      = [];
@@ -880,7 +906,7 @@ EOT;
 		foreach ( $functions['user'] as $function ) {
 			$reflection = new \ReflectionFunction( $function );
 			$phpdoc     = $reflection->getDocComment();
-			if ( false === stripos( $phpdoc, '@access public' ) ) {
+			if ( false === $phpdoc || false === stripos( $phpdoc, '@access public' ) ) {
 				continue;
 			}
 			$apis[] = self::get_simple_representation( $reflection );
@@ -896,7 +922,7 @@ EOT;
 			foreach ( $reflection->getMethods() as $method ) {
 				$method_reflection = new \ReflectionMethod( $method->class, $method->name );
 				$phpdoc            = $method_reflection->getDocComment();
-				if ( false === stripos( $phpdoc, '@access public' ) ) {
+				if ( false === $phpdoc || false === stripos( $phpdoc, '@access public' ) ) {
 					continue;
 				}
 				$apis[] = self::get_simple_representation( $method_reflection );
@@ -907,7 +933,7 @@ EOT;
 	}
 
 	/**
-	 * @return array<int, array{phpdoc: array<string, mixed>, type: string, signature: string, short_name: string, full_name: string, class: string, api_slug?: string}>
+	 * @return array<int, ApiRepresentation>
 	 */
 	private function get_behat_steps() {
 		$apis    = [];
@@ -924,7 +950,7 @@ EOT;
 			foreach ( $reflection->getMethods() as $method ) {
 				$method_reflection = new \ReflectionMethod( $method->class, $method->name );
 				$phpdoc            = $method_reflection->getDocComment();
-				if ( false === stripos( $phpdoc, '@access public' ) ) {
+				if ( false === $phpdoc || false === stripos( $phpdoc, '@access public' ) ) {
 					continue;
 				}
 				$apis[] = self::get_simple_representation( $method_reflection );
@@ -935,16 +961,18 @@ EOT;
 	}
 
 	/**
-	 * @param array<string, mixed> $cmd
-	 * @param string[] $parent
-	 * @param bool $verbose
+	 * @param CommandDump  $cmd
+	 * @param list<string> $parent
+	 * @param bool         $verbose
 	 * @return void
 	 */
 	private static function gen_cmd_pages( $cmd, $parent = [], $verbose = false ) { // phpcs:ignore Universal.NamingConventions.NoReservedKeywordParameterNames.parentFound
 		$parent[] = $cmd['name'];
 
+		/** @var array<string, ParamSpec>|null $params */
 		static $params;
 		if ( ! isset( $params ) ) {
+			/** @var array<string, ParamSpec>|null $params */
 			$params = WP_CLI::runcommand(
 				'cli param-dump',
 				[
@@ -953,6 +981,9 @@ EOT;
 					'parse'  => 'json',
 				]
 			);
+			if ( ! is_array( $params ) ) {
+				WP_CLI::error( 'Could not dump parameters.' );
+			}
 			// Preserve positioning of 'url' param.
 			$url_param = $params['url'];
 			unset( $params['url'] );
@@ -998,11 +1029,11 @@ EOT;
 			$docs = htmlspecialchars( $docs, ENT_COMPAT, 'UTF-8' );
 
 			// Decrease header level.
-			$docs = preg_replace( '/^## /m', '### ', $docs );
+			$docs = (string) preg_replace( '/^## /m', '### ', $docs );
 
 			// Escape `--` so that it doesn't get converted into `&mdash;`.
-			$docs = preg_replace( '/^(\[?)--/m', '\1\--', $docs );
-			$docs = preg_replace( '/^(\s\s)--/m', '\1\--', $docs );
+			$docs = (string) preg_replace( '/^(\[?)--/m', '\1\--', $docs );
+			$docs = (string) preg_replace( '/^(\s\s)--/m', '\1\--', $docs );
 
 			// Remove word wrapping from docs
 			// Match words, '().,;', and --arg before/after the newline.
@@ -1035,7 +1066,7 @@ EOT;
 			$docs = implode( "\n", $bits );
 
 			// Decode HTML entities inside backticks.
-			$docs = preg_replace_callback(
+			$docs = (string) preg_replace_callback(
 				'/`([^`]*)`/',
 				function ( $matches ) {
 					return '`' . html_entity_decode( $matches[1], ENT_QUOTES | ENT_HTML401 ) . '`';
@@ -1044,14 +1075,14 @@ EOT;
 			);
 
 			// Hack to prevent double encoding in code blocks.
-			$docs = preg_replace( '/ &lt; /', ' < ', $docs );
-			$docs = preg_replace( '/ &gt; /', ' > ', $docs );
-			$docs = preg_replace( '/ &lt;&lt;/', ' <<', $docs );
-			$docs = preg_replace( '/&quot;/', '"', $docs );
-			$docs = preg_replace( '/wp&gt; /', 'wp> ', $docs );
-			$docs = preg_replace( '/2&gt;\//', '2>/', $docs );
-			$docs = preg_replace( '/=&gt;/', '=>', $docs );
-			$docs = preg_replace( '/ &amp;&amp; /', ' && ', $docs );
+			$docs = (string) preg_replace( '/ &lt; /', ' < ', $docs );
+			$docs = (string) preg_replace( '/ &gt; /', ' > ', $docs );
+			$docs = (string) preg_replace( '/ &lt;&lt;/', ' <<', $docs );
+			$docs = (string) preg_replace( '/&quot;/', '"', $docs );
+			$docs = (string) preg_replace( '/wp&gt; /', 'wp> ', $docs );
+			$docs = (string) preg_replace( '/2&gt;\//', '2>/', $docs );
+			$docs = (string) preg_replace( '/=&gt;/', '=>', $docs );
+			$docs = (string) preg_replace( '/ &amp;&amp; /', ' && ', $docs );
 
 			$global_parameters = <<<'EOT'
 These [global parameters](https://make.wordpress.org/cli/handbook/config/) have the same behavior across all commands and affect how WP-CLI interacts with WordPress.
@@ -1081,11 +1112,11 @@ EOT;
 			} else {
 				$replace_global = '$1' . PHP_EOL . PHP_EOL . $global_parameters;
 			}
-			$docs = preg_replace( '/(#?## GLOBAL PARAMETERS).+/s', $replace_global, $docs );
+			$docs = (string) preg_replace( '/(#?## GLOBAL PARAMETERS).+/s', $replace_global, $docs );
 
 			// Add link to argument syntax documentation after OPTIONS heading.
 			$options_note = 'See the [argument syntax](https://make.wordpress.org/cli/handbook/references/argument-syntax/) reference for a detailed explanation of the syntax conventions used.';
-			$docs         = preg_replace( '/(### OPTIONS)/', '$1' . PHP_EOL . PHP_EOL . $options_note, $docs );
+			$docs         = (string) preg_replace( '/(### OPTIONS)/', '$1' . PHP_EOL . PHP_EOL . $options_note, $docs );
 
 			$binding['docs'] = $docs;
 		}
@@ -1127,6 +1158,7 @@ EOT;
 		}
 
 		foreach ( $cmd['subcommands'] as $subcmd ) {
+			/** @var CommandDump $subcmd */
 			self::gen_cmd_pages( $subcmd, $parent, $verbose );
 		}
 	}
@@ -1135,7 +1167,7 @@ EOT;
 	 * Get a simple representation of a function or method
 	 *
 	 * @param \ReflectionMethod|\ReflectionFunction $reflection
-	 * @return array{phpdoc: array<string, mixed>, type: string, signature: string, short_name: string, full_name: string, class: string, api_slug?: string}
+	 * @return ApiRepresentation
 	 */
 	private static function get_simple_representation( $reflection ) {
 		$signature  = $reflection->getName();
@@ -1154,8 +1186,10 @@ EOT;
 					$parameter_signature .= ' = null';
 				} elseif ( true === $default_value ) {
 					$parameter_signature .= ' = true';
-				} else {
+				} elseif ( is_scalar( $default_value ) ) {
 					$parameter_signature .= ' = ' . $default_value;
+				} else {
+					$parameter_signature .= ' = ' . var_export( $default_value, true );
 				}
 			}
 			$parameters[] = $parameter_signature;
@@ -1165,21 +1199,17 @@ EOT;
 		} else {
 			$signature = $signature . '()';
 		}
-		$phpdoc = self::parse_docblock( $reflection->getDocComment() );
+		$phpdoc = self::parse_docblock( (string) $reflection->getDocComment() );
 		$phpdoc = self::parse_behat_attributes( $reflection, $phpdoc );
 		$type   = strtolower( str_replace( 'Reflection', '', get_class( $reflection ) ) );
 		$class  = '';
-		switch ( $type ) {
-			case 'method':
-				$separator = $reflection->isStatic() ? '::' : '->';
-				$class     = $reflection->class;
-				$full_name = $class . $separator . $reflection->getName();
-				$signature = $class . $separator . $signature;
-				break;
-			case 'function':
-			default:
-				$full_name = $reflection->getName();
-				break;
+		if ( $reflection instanceof \ReflectionMethod ) {
+			$separator = $reflection->isStatic() ? '::' : '->';
+			$class     = $reflection->class;
+			$full_name = $class . $separator . $reflection->getName();
+			$signature = $class . $separator . $signature;
+		} else {
+			$full_name = $reflection->getName();
 		}
 
 		if ( isset( $phpdoc['behat_step'] ) ) {
@@ -1204,8 +1234,8 @@ EOT;
 	 * `@Given an empty directory` docblock annotations.
 	 *
 	 * @param \ReflectionMethod|\ReflectionFunction $reflection
-	 * @param array{description: string, short_description?: string, long_description?:string, behat_step?: string, parameters: array<string, mixed>} $phpdoc
-	 * @return array{description: string, short_description?: string, long_description?:string, behat_step?: string, parameters: array<string, mixed>}
+	 * @param ParsedPhpDoc                          $phpdoc
+	 * @return ParsedPhpDoc
 	 */
 	private static function parse_behat_attributes( $reflection, $phpdoc ) {
 		if ( ! method_exists( $reflection, 'getAttributes' ) ) {
@@ -1234,7 +1264,8 @@ EOT;
 			if ( ! isset( $phpdoc['parameters'][ $step ] ) ) {
 				$phpdoc['parameters'][ $step ] = [];
 			}
-			$phpdoc['parameters'][ $step ][] = preg_split( '/[\s]+/', $pattern, 3 );
+			$parts                           = preg_split( '/[\s]+/', $pattern, 3 );
+			$phpdoc['parameters'][ $step ][] = false !== $parts ? $parts : [];
 		}
 
 		return $phpdoc;
@@ -1244,7 +1275,7 @@ EOT;
 	 * Parse PHPDoc into a structured representation.
 	 *
 	 * @param string $docblock
-	 * @return array{description: string, short_description?: string, long_description?:string, behat_step?: string, parameters: array<string, mixed>}
+	 * @return ParsedPhpDoc
 	 */
 	private static function parse_docblock( $docblock ) {
 		$ret        = [
@@ -1253,17 +1284,17 @@ EOT;
 		];
 		$extra_line = '';
 		$in_param   = false;
-		foreach ( preg_split( "/(\r?\n)/", $docblock ) as $line ) {
+		$lines      = preg_split( "/(\r?\n)/", $docblock );
+		foreach ( false !== $lines ? $lines : [] as $line ) {
 			if ( preg_match( '/^(?=\s+?\*[^\/])(.+)/', $line, $matches ) ) {
 				$info = trim( $matches[1] );
-				$info = preg_replace( '/^(\*\s+?)/', '', $info );
+				$info = (string) preg_replace( '/^(\*\s+?)/', '', $info );
 				if ( $in_param && ! empty( $info ) && '@' !== $info[0] ) {
 					list( $param_name, $key )                     = $in_param;
 					$ret['parameters'][ $param_name ][ $key ][2] .= PHP_EOL . $info;
 				} elseif ( ! empty( $info ) && '@' !== $info[0] ) {
 					$ret['description'] .= PHP_EOL . "{$extra_line}{$info}";
-				} else {
-					preg_match( '/@(\w+)/', $info, $matches );
+				} elseif ( preg_match( '/@(\w+)/', $info, $matches ) ) {
 					$param_name = $matches[1];
 					$value      = str_replace( "@$param_name ", '', $info );
 
@@ -1274,7 +1305,8 @@ EOT;
 					if ( ! isset( $ret['parameters'][ $param_name ] ) ) {
 						$ret['parameters'][ $param_name ] = [];
 					}
-					$ret['parameters'][ $param_name ][] = preg_split( '/[\s]+/', $value, 3 );
+					$parts                              = preg_split( '/[\s]+/', $value, 3 );
+					$ret['parameters'][ $param_name ][] = false !== $parts ? $parts : [];
 					end( $ret['parameters'][ $param_name ] );
 					$key = key( $ret['parameters'][ $param_name ] );
 					reset( $ret['parameters'][ $param_name ] );
@@ -1308,7 +1340,7 @@ EOT;
 	 */
 	private static function render( string $path, $binding ): string {
 		$m        = new Mustache_Engine();
-		$template = file_get_contents( self::get_handbook_path() . "/bin/templates/$path" );
+		$template = (string) file_get_contents( self::get_handbook_path() . "/bin/templates/$path" );
 		return $m->render( $template, $binding );
 	}
 
@@ -1327,7 +1359,7 @@ EOT;
 		}
 		if ( ! mkdir( $dir ) ) {
 			$error = error_get_last();
-			WP_CLI::error( sprintf( "Failed to create '%s' directory: %s", $dir, $error['message'] ) );
+			WP_CLI::error( sprintf( "Failed to create '%s' directory: %s", $dir, $error['message'] ?? '' ) );
 		}
 		WP_CLI::log( sprintf( "Removed existing contents of '%s'", $dir ) );
 	}
