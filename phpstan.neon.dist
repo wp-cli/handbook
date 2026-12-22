@@ -1,5 +1,5 @@
 parameters:
-  level: 6
+  level: 9
   paths:
     - bin
   scanDirectories:
@@ -8,4 +8,4 @@ parameters:
     - bin/packages (?)
   treatPhpDocTypesAsCertain: false
   strictRules:
-    strictCalls: true
+    strictFunctionCalls: true
