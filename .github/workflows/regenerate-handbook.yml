@@ -27,14 +27,22 @@ jobs:
       - name: Install Composer dependencies & cache dependencies
         uses: ramsey/composer-install@65e4f84970763564f46a70b8a54b90d033b3bdda # v4
 
-      - name: Install WP-CLI
+      # Fetch from git rather than raw.githubusercontent.com, which caches
+      # branch URLs (max-age=300) and can serve the previous stable Phar right
+      # after a release is promoted.
+      - name: Fetch WP-CLI nightly and stable builds
+        shell: bash
         run: |
-          curl -O https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli-nightly.phar
-          sudo mv wp-cli-nightly.phar /usr/local/bin/wp
-          sudo chmod +x /usr/local/bin/wp
-
-      - name: Download latest stable WP-CLI for comparison
-        run: curl -sSfL -o "$RUNNER_TEMP/wp-cli-stable.phar" https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar
+          git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch gh-pages \
+            https://github.com/wp-cli/builds.git "$RUNNER_TEMP/builds"
+          git -C "$RUNNER_TEMP/builds" show HEAD:phar/wp-cli-nightly.phar > "$RUNNER_TEMP/wp-cli-nightly.phar"
+          git -C "$RUNNER_TEMP/builds" show HEAD:phar/wp-cli.phar > "$RUNNER_TEMP/wp-cli-stable.phar"
+          sudo install -m 0755 "$RUNNER_TEMP/wp-cli-nightly.phar" /usr/local/bin/wp
+          (
+            cd "$RUNNER_TEMP"
+            echo "Nightly: $(wp --version)"
+            echo "Stable:  $(php wp-cli-stable.phar --version)"
+          )
 
       - name: Install non-bundled packages
         run: bash bin/install_packages.sh
