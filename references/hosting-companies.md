@@ -91,7 +91,7 @@ In alphabetical order:
 * [Templ](https://templ.io/)
 * [True-False Hosting](https://truefalsehosting.rs)
 * [TrulyWP](https://trulywp.com/)
-* [turbopress](https://turbopress.de/wordpress-hosting/)
+* [turbopress](https://turbopress.io/en/wordpress-hosting/)
 * [TVC.Net](https://tvcnet.com/)
 * [UNLIMITED.RS](https://unlimited.rs/)
 * [Veerotech](https://www.veerotech.net/)
