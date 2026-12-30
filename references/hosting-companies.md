@@ -12,6 +12,7 @@ In alphabetical order:
 * [Altis Cloud Platform](https://www.altis-dxp.com/)
 * [AltusHost](https://www.altushost.com/)
 * [Amimoto](https://amimoto-ami.com/)
+* [ArabyHost](https://arabyhost.com/)
 * [BigCloudy](https://bigcloudy.com/)
 * [Bluehost](https://www.bluehost.com/)
 * [Cyberfusion](https://cyberfusion.io)
