@@ -93,9 +93,9 @@ WP-CLI provides many pre-built step definitions. Here are the most commonly used
 
 #### When (Actions)
 
-- `When I run 'wp command'` - Execute a command and expect success
-- `When I try 'wp command'` - Execute a command (success or failure)
-- `When I launch in the background 'wp command'` - Run command in background
+- `` When I run `wp command` `` - Execute a command and expect exit code 0 and no STDERR output
+- `` When I try `wp command` `` - Execute a command without requiring exit code 0 or empty STDERR; assert the expected result afterward
+- `` When I launch in the background `wp command` `` - Run a command in the background
 
 #### Then (Assertions)
 
@@ -341,7 +341,7 @@ Feature: Post management
 
 ### Testing Error Messages
 
-Use `When I try` instead of `When I run` to allow commands to fail:
+Use `When I try` instead of `When I run` when a non-zero exit code or STDERR output is expected. Then assert the expected exit code and output:
 
 ```gherkin
 Scenario: Error when plugin doesn't exist
