@@ -295,6 +295,65 @@ wp db import backup.sql
 wp db cli
 ```
 
+## Site Maintenance
+
+### Check how transients are stored
+
+Before cleaning up transients, check whether your site stores them in the database or in an external object cache:
+
+```
+wp transient type
+```
+
+### Delete expired transients
+
+Remove expired database-backed transients from `wp_options`:
+
+```
+wp transient delete --expired
+```
+
+> **Note:** When an external object cache is active, `wp transient delete --expired` still operates on database rows and prints a warning. To clear all transients instead, run `wp transient delete --all`.
+
+### List scheduled cron events
+
+```
+wp cron event list
+```
+
+### Run all due cron events immediately
+
+Useful when scheduled posts or background tasks have not fired:
+
+```
+wp cron event run --due-now
+```
+
+### Delete old post revisions
+
+List existing post revisions first to see how many are stored:
+
+```
+wp post list --post_type=revision --format=ids
+```
+
+To permanently delete all post revisions in bash (macOS, Linux, Git Bash, or WSL on Windows):
+
+```
+wp post delete $(wp post list --post_type=revision --format=ids) --force
+```
+
+In PowerShell, split the space-separated IDs before deleting them:
+
+```powershell
+$revisionIds = (wp post list --post_type=revision --format=ids) -split '\s+' | Where-Object { $_ }
+if ($revisionIds) {
+    wp post delete $revisionIds --force
+}
+```
+
+> **Warning:** Deleting revisions with `--force` is permanent and bypasses the trash. Export a database backup (`wp db export backup.sql`) before running bulk deletions.
+
 ## WP-CLI Itself
 
 ### Check the installed version of WP-CLI
